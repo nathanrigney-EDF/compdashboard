@@ -1,19 +1,6 @@
 {
   "articles": [
     {
-      "id": "palantir-rss-palantir-technologies--pltr--signed-a-poland-defen",
-      "companyId": "palantir",
-      "companyName": "Palantir Technologies",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "Palantir Technologies (PLTR) Signed A Poland Defense Software Agreement - Yahoo Finance",
-      "description": "Palantir Technologies (PLTR) Signed A Poland Defense Software Agreement&nbsp;&nbsp;Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQTBVdWFqRFFUWS1RNWFsTHgwS25MWWtuVmRDN2M3UGxKT0VDSHYyQ3dBOVc3anNMdjM4Z0NSZ3B0UGZGc3B3LTNPMXBpTlJoVWVUVEpvcl9sZmxOenpSR1E4YWNScHZ0a3cxT25rUEVwN1FNcXdKaVNKSUs3Y1ppcVRkNTllcFNkWERTWnpSM0k5N09wUHdxVVp2b3ViSlVSNE5Pc1U1bw?oc=5",
-      "publishedAt": "2026-11-28T02:09:00+00:00",
-      "fetchedAt": "2026-11-28T17:54:01.204894+00:00"
-    },
-    {
       "id": "dataminr-rss-dataminr-launches-first-alert-advanced-and-secures",
       "companyId": "dataminr",
       "companyName": "Dataminr",
@@ -23,24 +10,11 @@
       "title": "Dataminr Launches First Alert Advanced and Secures Landmark $318 Million Contract with the U.S. Department of War - The National Law Review",
       "description": "Dataminr Launches First Alert Advanced and Secures Landmark $318 Million Contract with the U.S. Department of War&nbsp;&nbsp;The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbW93SldJMEJjelFxMUJ4X3FlaVhNWk1nX2UwX19zcHBlTlBoaVBvVS1BWVlzYV96djFKWkVFNS1YcVJvU05QdUdzdHREMG8xSng5ZUpVVU13SWo5bHoyU2VCS1k1OW5FcXZBS0pGNF92cjlvVHNncndCbFhwelYxempqZG1jY0kwM0paLVdWMFFHU3Bpd3lYVlNsNnA5c3lXWV9ZQkRXa2EzS2N2NW5BZQ?oc=5",
-      "publishedAt": "2026-11-28T00:20:56+00:00",
-      "fetchedAt": "2026-11-28T17:54:10.645939+00:00"
-    },
-    {
-      "id": "palantir-rss-poland-signs-ai-defense-software-agreement-with-pa",
-      "companyId": "palantir",
-      "companyName": "Palantir Technologies",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "Poland Signs AI Defense Software Agreement With Palantir (NASDAQ: PLTR) As Financial Terms Remain Undisclosed - Foreign Policy Journal",
-      "description": "Poland Signs AI Defense Software Agreement With Palantir (NASDAQ: PLTR) As Financial Terms Remain Undisclosed&nbsp;&nbsp;Foreign Policy Journal",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUlPQ1B0Q19sMGZTNmdUb0hNT3k4cVdLX29XVXRyLVQtVDRURzhSeGJyV09BRF9XY21YVWg5NEhlamVrVG5GMDhpRzdaRl9Wcm1ya2tCdlBjUmpoRUJSNzRYQlF2em9nS3IxRmtqRjF5dFBfT1F3S1hXTjNjYWd1SmY5dHNtbThROHNRUXZKeTM5UG1FVFBZRTd3dk9keF9LbnVRMGRUWnlNUjdRYTlLLXplNmdUZ3dCN0xOYmROS0plVFBaYXdaWHhJSVo4QzZqN1JfeGk4MjlmOUdEWEpzSldGa3lyNUpDbEdv?oc=5",
-      "publishedAt": "2026-11-27T19:55:00+00:00",
-      "fetchedAt": "2026-11-28T17:54:01.204918+00:00"
+      "publishedAt": "2026-11-29T03:04:21+00:00",
+      "fetchedAt": "2026-11-29T18:26:43.267414+00:00"
     }
   ],
-  "generatedAt": "2026-11-28T17:55:24.104582+00:00",
+  "generatedAt": "2026-11-29T18:28:44.252588+00:00",
   "periodHours": 28,
-  "count": 3
+  "count": 1
 }
