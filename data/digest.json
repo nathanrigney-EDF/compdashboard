@@ -1,20 +1,59 @@
 {
   "articles": [
     {
-      "id": "shadowdragon-rss-shadowdragon--receives-frost-and-sullivan-s-2026-g",
-      "companyId": "shadowdragon",
-      "companyName": "ShadowDragon",
-      "category": "osint",
+      "id": "wyvern-pr-planet-9-renews-wyvern-wingman-pro-certified-opera",
+      "companyId": "wyvern",
+      "companyName": "Wyvern",
+      "category": "geoint",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "Planet 9 Renews WYVERN WINGMAN PRO Certified Operator Status - Avi-Go",
+      "description": "Press release / announcement from Wyvern",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qS05EX0Q4dkRHdFpYMmZOQ0NNcTFFUUtoNF9HNHJzdG1KVkpud1I0MldQX0RxN29WMzNoWHZfUk9mSGFYZlJtb0stbi1EM2xKQjR1ZGdPMzU3MjlDRnh4cWktc1BLeUtOZlhndWcxUlN4QVE?oc=5",
+      "publishedAt": "2026-12-01T14:13:49+00:00",
+      "fetchedAt": "2026-12-02T07:31:01.115361+00:00"
+    },
+    {
+      "id": "blacksky-rss-nro-expands-blacksky-eocl-contract-with-the-additi",
+      "companyId": "blacksky",
+      "companyName": "BlackSky Technology",
+      "category": "satellite",
       "source": "news",
       "sourceName": "Google News",
-      "title": "ShadowDragon\u00ae Receives Frost and Sullivan\u2019s 2026 Global Transformational Innovation Leadership Recognition - Business Wire",
-      "description": "ShadowDragon\u00ae Receives Frost and Sullivan\u2019s 2026 Global Transformational Innovation Leadership Recognition&nbsp;&nbsp;Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVlBaWHZUWDdHVmpYTTVmT01RQjZIdEpfZEY2bmR0WDZfUnVoZVJOMk1FM3VLaGY5U1JPcWRTMFZXQS1McTlhbXE2VjRCYzRBLTM2ekdmYjZHUFUzTHZBX1dleHJXLUgyT2FXalhKb28yeWNsRnlabUduZTk3eDNlS1F6TnhFTWVkYThCZ3ExWWpjTHdoVERydUZWZE1Sa0JiTmdFRVk3ejI4UXVfSEU5dDd1bDRua0tXajc3RXlQM0N0QVJsR1VwVGFqNVRwLTdHYXpYQ0Vwb3QtR1k1SE9hZW93NFRxWERQUWtESUc5U3A0ck0?oc=5",
-      "publishedAt": "2026-11-30T16:32:00+00:00",
-      "fetchedAt": "2026-11-30T23:03:20.941328+00:00"
+      "title": "NRO Expands BlackSky EOCL Contract with the Addition of Gen-3 Assured Access Services - Business Wire",
+      "description": "NRO Expands BlackSky EOCL Contract with the Addition of Gen-3 Assured Access Services&nbsp;&nbsp;Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcld3RTkxZjQ2dmVRRk9sMUJuUF9WUm1MQ2ZIU2VZelBSOHh0UjZyd0RWbERYWmgyZUY2OGx0TWxrZndtdUhOVl9rOU9jRERMaWRNekdrQXllSG9nZHZ6Nm5GaS1MWmNaZzZmU1ptNnZPMTZRRDJoQWd0ZGQ3REtoQUVzN3ZpVkFncFY3a2JwQWpiQVV5alRtcVJVMWo4OXY5QmVxVjltYkMxVHFIcGs1eGxacno3STRkejdpU2d4N0ZWbHVsa09ubjQxME1pV2VGR3pZRjY4Zkc0UQ?oc=5",
+      "publishedAt": "2026-12-01T13:45:47+00:00",
+      "fetchedAt": "2026-12-02T07:29:58.668751+00:00"
+    },
+    {
+      "id": "heo-rss-nro-expands-blacksky-eocl-contract-with-the-additi",
+      "companyId": "heo",
+      "companyName": "HEO",
+      "category": "satellite",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "NRO Expands BlackSky EOCL Contract with the Addition of Gen-3 Assured Access Services - Yahoo Finance",
+      "description": "NRO Expands BlackSky EOCL Contract with the Addition of Gen-3 Assured Access Services&nbsp;&nbsp;Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHlxbDYyeHZSRkhScVdPYjRXVVEwZm50WVNfWUUxS21obDNoTFhCSXhUclRRdV9PY01EdkxCSlpBMjZqb1cteGpEOV9wckVrLXVwVC1mOXZqSzZlS2oyVU9wMVpMOGx4TDhXSjM1MzJ2SlByUFZfczVienZKdkpVeGxXX2tGelNtaS1TaThIam4taEsxNEFxX1M2QQ?oc=5",
+      "publishedAt": "2026-12-01T13:30:00+00:00",
+      "fetchedAt": "2026-12-02T07:30:10.815739+00:00"
+    },
+    {
+      "id": "palantir-poland-signs--300-million-deal-for-palantir-battle",
+      "companyId": "palantir",
+      "companyName": "Palantir Technologies",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Naturalnews.com",
+      "title": "Poland Signs $300 Million Deal for Palantir Battlefield AI",
+      "description": "Poland\u2019s Ministry of National Defense\u00a0(MON) signed a five-year agreement with U.S. data analytics firm Palantir Technologies Inc. on Friday, Nov. 27, for its Maven Smart System, an artificial intelligence (AI) platform used to support military decision-making\u2026",
+      "url": "https://www.naturalnews.com/2026-12-01-poland-signs-agreement-for-palantir-battlefield-ai.html",
+      "publishedAt": "2026-12-01T06:00:00Z",
+      "fetchedAt": "2026-12-02T07:27:41.798118+00:00"
     }
   ],
-  "generatedAt": "2026-11-30T23:05:50.556642+00:00",
+  "generatedAt": "2026-12-02T07:31:06.770155+00:00",
   "periodHours": 28,
-  "count": 1
+  "count": 4
 }
