@@ -1,59 +1,46 @@
 {
   "articles": [
     {
-      "id": "planet-labs-pr-planet-labs-pbc--pl--set-to-release-quarterly-earn",
-      "companyId": "planet-labs",
-      "companyName": "Planet Labs",
+      "id": "cognyte-rss-cognyte-gears-up-for-q3-earnings--here-s-what-inve",
+      "companyId": "cognyte",
+      "companyName": "Cognyte",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "Cognyte Gears Up for Q3 Earnings: Here's What Investors Can Expect - TradingView",
+      "description": "Cognyte Gears Up for Q3 Earnings: Here's What Investors Can Expect&nbsp;&nbsp;TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2pCeHBzdkw0LWx0NUU4N3ZHZDRiY1Jqb1YtT2gtZ3VTMGw1cnppdFNRMnVsWS15YnFPWU5ENW5CR29LeTBHQ1piYVdiMTA2bXFESEVUQnlzenl2X3dWYnI0Z0xpMGFSZFRHWGlteXBRNm1CRVFTUlVkckhuY3RoeDZkNXBPODdCdkRpTi10V1pRcG9ENG1JOW1RSDZvNG9Zb1NQdDlOZGdaQ2ZydEhNV1oyYVBfQnFob1RBaWRR?oc=5",
+      "publishedAt": "2026-12-04T13:23:00+00:00",
+      "fetchedAt": "2026-12-04T18:37:38.089552+00:00"
+    },
+    {
+      "id": "l3harris-pr-l3harris-expands-partnership-to-advance-tomahawk-p",
+      "companyId": "l3harris",
+      "companyName": "L3Harris Technologies",
       "category": "satellite",
       "source": "press_release",
       "sourceName": "Press Release",
-      "title": "Planet Labs PBC (PL) Set to Release Quarterly Earnings on Thursday - MarketBeat",
-      "description": "Press release / announcement from Planet Labs",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSHFlUVFIcHdPLUtnZFpaVWQ5TTlVT3Qwb0ZyNml1TkJTVi1mVTROVHh3bFNfY1RYeko2RGd6OHAweWE3YkRUMTRLdjdfR2F6Y0stLWhzUEd3cnhOQlZjd2t2eFVBMlFxdVRVYjVVeHk4RG0xOWFJYnk0alNzQy1ha3QzUUQyWjk2c2c1SGtlTWlrLWVwVDMwOUFyVFBJeEFpdE9BVExVM0R3UUFfS0Y5azU1LVgzTWJCUVYtdVhSaDVsZVNSZFE?oc=5",
-      "publishedAt": "2026-12-03T06:16:46+00:00",
-      "fetchedAt": "2026-12-03T12:13:19.791384+00:00"
+      "title": "L3Harris Expands Partnership to Advance Tomahawk Production - Joint Forces News",
+      "description": "Press release / announcement from L3Harris Technologies",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmMyZnVOSHRNVS04dGU1TGtjc1pTT1llMVFrenB4X3ZuYkstYmtWZDZMWncyRXFwOHM3TE5WV0NHTThCWjFOeVBRUk1OTzRBZVVEVVNza2M0VmdkOWpPS0NuenEzYzZ3dmJnaEE3RDdBaWl6elNDUE1PM1F5SjFwejJqZnRGWHc2REJFTEJQOVdTVjhhWTZERnA0ZGI1UHdWcTM5bXpMdDFGWWRGak43QXRqb3NYR21r?oc=5",
+      "publishedAt": "2026-12-04T07:21:41+00:00",
+      "fetchedAt": "2026-12-04T18:38:56.773040+00:00"
     },
     {
-      "id": "vantor-rss-blacksky-says-nro-tripled-spy-satellite-imagery-or",
-      "companyId": "vantor",
-      "companyName": "Vantor (fmr. Maxar)",
-      "category": "satellite",
+      "id": "palantir-rss-poland-is-bringing-palantir-into-every-military-br",
+      "companyId": "palantir",
+      "companyName": "Palantir Technologies",
+      "category": "osint",
       "source": "news",
       "sourceName": "Google News",
-      "title": "BlackSky Says NRO Tripled Spy Satellite Imagery Order; No Price or Agency Confirmation Yet - Tech Times",
-      "description": "BlackSky Says NRO Tripled Spy Satellite Imagery Order; No Price or Agency Confirmation Yet&nbsp;&nbsp;Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2FKVTBMUktKcXhGLWRTNzc1aFNCNjdnM3NqSXNsbTZ4ZTlsaGlQTnJlMUh5RFdqemM5aGdMcFRBZU42SER5bUtZeXJOaVA5NnNMdE9KbXg4cWxvam94amtLeHNaSTNRMmdIdTI4UDQ0UExQUm94cUFxMmNBdlh6emQ0bklIdFpQOVBpVF9KLXVvdG42TF9KcHBYeTkzUUllLTctYzZ1aW5vdzRPdVhxd3I0NTg0aURVUHc2SHpKVTRxeXpCVDBJTXhvSGFzemlRYjJySVdXY00?oc=5",
-      "publishedAt": "2026-12-03T03:14:52+00:00",
-      "fetchedAt": "2026-12-03T12:13:16.126362+00:00"
-    },
-    {
-      "id": "planet-labs-rss-blacksky-says-nro-tripled-spy-satellite-imagery-or",
-      "companyId": "planet-labs",
-      "companyName": "Planet Labs",
-      "category": "satellite",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "BlackSky Says NRO Tripled Spy Satellite Imagery Order; No Price or Agency Confirmation Yet - Tech Times",
-      "description": "BlackSky Says NRO Tripled Spy Satellite Imagery Order; No Price or Agency Confirmation Yet&nbsp;&nbsp;Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2FKVTBMUktKcXhGLWRTNzc1aFNCNjdnM3NqSXNsbTZ4ZTlsaGlQTnJlMUh5RFdqemM5aGdMcFRBZU42SER5bUtZeXJOaVA5NnNMdE9KbXg4cWxvam94amtLeHNaSTNRMmdIdTI4UDQ0UExQUm94cUFxMmNBdlh6emQ0bklIdFpQOVBpVF9KLXVvdG42TF9KcHBYeTkzUUllLTctYzZ1aW5vdzRPdVhxd3I0NTg0aURVUHc2SHpKVTRxeXpCVDBJTXhvSGFzemlRYjJySVdXY00?oc=5",
-      "publishedAt": "2026-12-03T03:14:52+00:00",
-      "fetchedAt": "2026-12-03T12:13:18.575424+00:00"
-    },
-    {
-      "id": "planet-labs-pr-planet-and-exolaunch-sign-multi-launch-agreement",
-      "companyId": "planet-labs",
-      "companyName": "Planet Labs",
-      "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Planet and Exolaunch Sign Multi-Launch Agreement - Quantisnow",
-      "description": "Press release / announcement from Planet Labs",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTZXSEN3QmNGZ1VDZ3lONkxqdjQ4anRuT2N6WndFbnRpU0JFOVRBUXNSTjVZNldPN0NjSWFZdFdIdU1YVzhqSlBYdzROMG5YVTdSOWpZX0JZWUZ1UG9GSmVOZG44M0hrTUhTc0RVcG0wZ09EU01lazlvbHdocjBCMmRSdENIRjlFSUtaNWdjdHI2eU1tTFE?oc=5",
-      "publishedAt": "2026-12-02T14:11:45+00:00",
-      "fetchedAt": "2026-12-03T12:13:19.791402+00:00"
+      "title": "Poland is bringing Palantir into every military branch - TechRadar",
+      "description": "Poland is bringing Palantir into every military branch&nbsp;&nbsp;TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWVFkOTJXWlVEaThpNWk5SWpxZVhlekwyVHhackl6TGRvZWdZTjJiWjdUcVZOdFl6bXI4NTFQX3BQUzR2VlJIejkyTkFCZ1BBMFlxZTBvN3lBYl9VZGhjZUE0OTlaTVJxd2tWOC04eU9kMXdvVXgyTWtUSkZvZVF3cVN4QmszemNQNmExOHNzRDFkaGZvREMtUXdvandkdFVFMkg1LU1hWXZaWHFMWmNxRTgzMVpjUVV4ekxhblRrNUtMNURMZGtvWkNIdFRkX3E1eXZQcmh2aDYzT0V4aVJN?oc=5",
+      "publishedAt": "2026-12-04T02:40:20+00:00",
+      "fetchedAt": "2026-12-04T18:36:46.607676+00:00"
     }
   ],
-  "generatedAt": "2026-12-03T12:14:01.623941+00:00",
+  "generatedAt": "2026-12-04T18:39:51.239222+00:00",
   "periodHours": 28,
-  "count": 4
+  "count": 3
 }
