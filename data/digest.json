@@ -1,20 +1,6 @@
 {
-  "articles": [
-    {
-      "id": "recorded-future-ai-driven-market-crash-could-impact-global-growth",
-      "companyId": "recorded-future",
-      "companyName": "Recorded Future",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "Gossiplankanews.com",
-      "title": "AI-driven market crash could impact global growth",
-      "description": "The Organisation for Economic Co-operation and Development (OECD) has warned that the global economy is facing growing risks due to an artificial intelligence (AI)-related stock market crash and the consequences of the Middle East war.\r\n<!--gossip-below-artic\u2026",
-      "url": "https://english.gossiplankanews.com/2026/12/ai-driven-market-crash-could-impact.html",
-      "publishedAt": "2026-12-05T15:35:11Z",
-      "fetchedAt": "2026-12-06T18:26:37.545867+00:00"
-    }
-  ],
-  "generatedAt": "2026-12-06T18:29:13.675105+00:00",
+  "articles": [],
+  "generatedAt": "2026-12-07T23:31:58.993408+00:00",
   "periodHours": 28,
-  "count": 1
+  "count": 0
 }
