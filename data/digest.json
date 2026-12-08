@@ -1,6 +1,46 @@
 {
-  "articles": [],
-  "generatedAt": "2026-12-07T23:31:58.993408+00:00",
+  "articles": [
+    {
+      "id": "vantor-geoint-pr-vantor-launches-space-sentry-to-automate-space-obj",
+      "companyId": "vantor-geoint",
+      "companyName": "Vantor",
+      "category": "geoint",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats - Morningstar",
+      "description": "Press release / announcement from Vantor",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTl83TkJZV0s0cFlrWlFYSHhoUWZIazZaQTJLOHQ4Q1l4MnZxcThnTEdKMGtVbDB6cFl1Wl93cUV3R0o0X2lsN05oSmRRLTY4WW8wWlpMeS1aZFJYQjdmWkptUXNGNUxJN1AtV2hDTEJxbGpXY3dRTlJaMDdwamZiaDRpUGVRdEFHR05QQXdMYThtZnEwRjNBWEZQa19LanhKRzA5MFlMeFg3SGlnMEFzaVUyTy1NYmdJUGJsdzdiZm02TEJIVTM1Ul94Rl9MWmRZekF3Q2dRdm9pM1RpdmlRTHZqcHRTMjNSU0VBR0NR?oc=5",
+      "publishedAt": "2026-12-08T15:28:00+00:00",
+      "fetchedAt": "2026-12-08T21:43:19.747801+00:00"
+    },
+    {
+      "id": "caci-pr-caci-developed-electronic-warfare-system-earns-avi",
+      "companyId": "caci",
+      "companyName": "CACI International",
+      "category": "osint",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "CACI-Developed Electronic Warfare System Earns Aviation Week Laureate Award - Quantisnow",
+      "description": "Press release / announcement from CACI International",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFQtR2hqRGJVSmZ3amZyY3FPb3RnUEFUakxvSVcxMXhsVV9XbFIzZFRKSHNGc05ESW94dTRLVVBPWVlWZzJiT25nTkJtTjRSVEM4WDlrQVV4VWhudHVWbTlqd0MxbllIMWRiNHYxUlVjakFNVGp1SHl3N1gxQkpuWGdfbnRjUV93ellRUk4yalVrLVVqQ0pLcjFpTXQ0RzZfLVc5T0IxdG9HLWtHOHRZTG4zRzJRZi1FTmc?oc=5",
+      "publishedAt": "2026-12-08T00:48:10+00:00",
+      "fetchedAt": "2026-12-08T21:41:12.146922+00:00"
+    },
+    {
+      "id": "satellogic-rss-satellite-data-services-market-size--share---forec",
+      "companyId": "satellogic",
+      "companyName": "Satellogic",
+      "category": "satellite",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "Satellite Data Services Market Size, Share & Forecast 2036 - Fact.MR",
+      "description": "Satellite Data Services Market Size, Share & Forecast 2036&nbsp;&nbsp;Fact.MR",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EYnVKQklaajR0UDZ0SGhqbF92N2tiT3JWcWN2TzhyYU5mdnVVNXFoX2tqaEZTeWtENnRuUmEzQWRTeWhSS0pJTndaWlBzeml0ZHlDMmE2bk9fZUw2V2tFSXJtRF96TWZWckdQVg?oc=5",
+      "publishedAt": "2026-12-07T18:30:00+00:00",
+      "fetchedAt": "2026-12-08T21:42:21.648021+00:00"
+    }
+  ],
+  "generatedAt": "2026-12-08T21:43:23.474549+00:00",
   "periodHours": 28,
-  "count": 0
+  "count": 3
 }
