@@ -1,98 +1,20 @@
 {
   "articles": [
     {
-      "id": "palantir-pr-palantir-technologies--pltr--partners-with-quickno",
-      "companyId": "palantir",
-      "companyName": "Palantir Technologies",
-      "category": "osint",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Palantir Technologies (PLTR) Partners With Quicknode on Blockchain Data - TradingView",
-      "description": "Press release / announcement from Palantir Technologies",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQXp5Rml6aTZ3M2VMYjZXZ2I0RzJKRms2TkF6QnJPQ00tbzRIdGRkTFp4WFdTZjNITzA3NDNpZjVabTFLX3dCRW81NkhqUFl6RWlEcjllTW9HTHd4cDYtVTIyRDFCOV94V29ZdkJnOHJTMWVHYm1udVpaNlJXUFZaWTBUN3FTdW9hQzlFU2FZOWVsSUVDNldZQ1pkUlRtbzFENENYanJITlEwcGRqNVBhZjllMkQtUFZxVXdqbWxSZzBSckhzTU9KVFhWcw?oc=5",
-      "publishedAt": "2026-12-10T21:51:00+00:00",
-      "fetchedAt": "2026-12-11T02:59:02.462555+00:00"
-    },
-    {
-      "id": "satellogic-rss-planet-signs--450-million-agreement-in-europe---qu",
-      "companyId": "satellogic",
-      "companyName": "Satellogic",
-      "category": "satellite",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "Planet Signs \u20ac450 Million Agreement in Europe - Quantisnow",
-      "description": "Planet Signs \u20ac450 Million Agreement in Europe&nbsp;&nbsp;Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXJpSDFDRDJqTElHblY4V1R6NXRNejNZMFh5ZGF1WDlFaGtTTGt0QlZLb3BsMUF6bzZmblVzeWg4UHQxU1R5M3hTaUVUczh6dHJKYm9Id1ZFYVBOWlVFS2lha2Zod050cHdHb2wtSmd2U2ZFVGppZmU1NVZWMW9xTlgxdmszc0gxT2ZNaVJuOTU?oc=5",
-      "publishedAt": "2026-12-10T21:06:53+00:00",
-      "fetchedAt": "2026-12-11T03:00:59.695442+00:00"
-    },
-    {
-      "id": "planet-labs-pr-planet-labs-pbc--pl--signs--450m-multi-year-europe",
-      "companyId": "planet-labs",
-      "companyName": "Planet Labs",
-      "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Planet Labs PBC (PL) Signs \u20ac450M Multi-Year European Contract Expansion - TradingView",
-      "description": "Press release / announcement from Planet Labs",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHJNVlFfWWswTXV1eGxuNlZWWGNUd0d3d2FPeV9oTXY1OUVlMEhWcjIybi01Skszck4tcXVQSnBzOUZXb3JvUE1palNvWWRLZjdIcDB0RXhEV0FlX1g5dHU3UzNSVldobTVtUGdnZXpDVFFvTG5aWGZXd1l2QjJkZjk3MU1kMWZLVlA0clVQVUxhOVJsTGMzT2VtQXk3MFhPMkp6aVNxUmdBQzh4R21NdGNNZFpBdjVpSkY5LXJYSnBKMkthTDZ6UEJn?oc=5",
-      "publishedAt": "2026-12-10T21:04:00+00:00",
-      "fetchedAt": "2026-12-11T03:00:48.701926+00:00"
-    },
-    {
-      "id": "wyvern-pr-wheels-up-becomes-wyvern-wingman-pro-certified---p",
-      "companyId": "wyvern",
-      "companyName": "Wyvern",
-      "category": "geoint",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Wheels Up becomes Wyvern Wingman Pro certified - Private Jet Card Comparisons",
-      "description": "Press release / announcement from Wyvern",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJnZk1NNXRnUmRzekZobkpMVG5WbVpmcmg4bWtCalBLZ1ZwOFBIYnBfMmRFaXpQNEdrWEFtbXJLS1h4Y0l0TTBNWDZucUFTX01QOENGaHNfeWw2a1JCVlltTVpYS0tvRXFqZHhBbTY5SEIyUHNqVE5ad2ZVWlB5bEdfOG1Zem9SbVFaOUxrMzdETXNRSURQVktWclo?oc=5",
-      "publishedAt": "2026-12-10T16:51:35+00:00",
-      "fetchedAt": "2026-12-11T03:01:52.819780+00:00"
-    },
-    {
-      "id": "satellogic-rss-satellogic-signs--13-million-agreement-to-deliver",
-      "companyId": "satellogic",
-      "companyName": "Satellogic",
-      "category": "satellite",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "Satellogic Signs $13 Million Agreement to Deliver In-Orbit NewSat Satellite to an International Government Customer - TMCnet",
-      "description": "Satellogic Signs $13 Million Agreement to Deliver In-Orbit NewSat Satellite to an International Government Customer&nbsp;&nbsp;TMCnet",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaml4dkRhSTRPVHF4RTMwQ2d4aHh3eTRYbzdOREpRbGVpWlc3YnpGb1RfRUREZGMzbC1mYXNCVVdkNklkbWpzMkZuVG5sUmxsbElGVjQxUlp0eThQeEZWQThwMFIyZHlYcDA1Um45a1BLUmV0MUgtLXUtYjVRNjhIQUNlVW9XSzNHa05HTWhtVmFhUVdfSE8xeF9vMzFmbzBmWGxhTDdaZ2Ryc1lTZ2xsNA?oc=5",
-      "publishedAt": "2026-12-10T15:25:28+00:00",
-      "fetchedAt": "2026-12-11T03:00:59.695416+00:00"
-    },
-    {
-      "id": "satellogic-rss-a-government-agency-agreed-to-buy-an-operating-ear",
-      "companyId": "satellogic",
-      "companyName": "Satellogic",
-      "category": "satellite",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "A government agency agreed to buy an operating Earth-imaging satellite already in orbit. - StockTitan",
-      "description": "A government agency agreed to buy an operating Earth-imaging satellite already in orbit.&nbsp;&nbsp;StockTitan",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdjVDWGRlX2J5ZXFhZTBESzNqakkwanFITmJScDVvVFJwMWtud1psXzRpODVuY1BnZEIzRHlFU01YTW1yXzFzNWNCM282RjhQbUhac2dZNkNINkdEZHktUUJVWnRnVEFQU0NkS0duZThuV3luVHNWRHhwcko5NzB5dFdSUWVnMU1xNjV6d0Rmc2ExZHVJNWUzRmE3NmJfN05YTTR1TVVSXzZDUjNkYVhuSEU0cnRHVk5iR005QQ?oc=5",
-      "publishedAt": "2026-12-10T13:00:00+00:00",
-      "fetchedAt": "2026-12-11T03:00:59.695460+00:00"
-    },
-    {
-      "id": "recorded-future-ai-helped-find-a-weakness-in-internet-security---w",
+      "id": "recorded-future-plateau-killings--tinubu-sends-security-adviser-as",
       "companyId": "recorded-future",
       "companyName": "Recorded Future",
       "category": "osint",
       "source": "news",
-      "sourceName": "The Conversation Africa",
-      "title": "AI helped find a weakness in internet security \u2013 what it means for your digital privacy",
-      "description": "AI models are beginning to undermine cryptography \u2013 in theory. But potential future AIs pose a threat to your privacy today. Here\u2019s how.",
-      "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
-      "publishedAt": "2026-12-09T23:16:13Z",
-      "fetchedAt": "2026-12-11T02:59:06.860118+00:00"
+      "sourceName": "The Punch",
+      "title": "Plateau killings: Tinubu sends security adviser as Shettima visits",
+      "description": "After the Barkin Ladi killings, Tinubu sent Maj Gen Famadewa to Plateau while VP Shettima makes a condolence visit and NIREC leaders call for peace.\n\nRead More: https://punchng.com/plateau-killings-tinubu-sends-security-adviser-as-shettima-visits/",
+      "url": "https://punchng.com/plateau-killings-tinubu-sends-security-adviser-as-shettima-visits/",
+      "publishedAt": "2026-12-11T00:37:58Z",
+      "fetchedAt": "2026-12-12T02:59:13.973064+00:00"
     }
   ],
-  "generatedAt": "2026-12-11T03:01:58.332471+00:00",
+  "generatedAt": "2026-12-12T03:02:13.863784+00:00",
   "periodHours": 28,
-  "count": 7
+  "count": 1
 }
