@@ -1,20 +1,6 @@
 {
-  "articles": [
-    {
-      "id": "recorded-future-plateau-killings--tinubu-sends-security-adviser-as",
-      "companyId": "recorded-future",
-      "companyName": "Recorded Future",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "The Punch",
-      "title": "Plateau killings: Tinubu sends security adviser as Shettima visits",
-      "description": "After the Barkin Ladi killings, Tinubu sent Maj Gen Famadewa to Plateau while VP Shettima makes a condolence visit and NIREC leaders call for peace.\n\nRead More: https://punchng.com/plateau-killings-tinubu-sends-security-adviser-as-shettima-visits/",
-      "url": "https://punchng.com/plateau-killings-tinubu-sends-security-adviser-as-shettima-visits/",
-      "publishedAt": "2026-12-11T00:37:58Z",
-      "fetchedAt": "2026-12-12T02:59:13.973064+00:00"
-    }
-  ],
-  "generatedAt": "2026-12-12T03:02:13.863784+00:00",
+  "articles": [],
+  "generatedAt": "2026-12-13T01:46:59.015419+00:00",
   "periodHours": 28,
-  "count": 1
+  "count": 0
 }
