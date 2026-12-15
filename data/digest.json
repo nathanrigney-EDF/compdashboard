@@ -1,6 +1,20 @@
 {
-  "articles": [],
-  "generatedAt": "2026-12-14T01:33:46.431774+00:00",
+  "articles": [
+    {
+      "id": "planet-labs-pr-planet-labs-pbc--pl--renews-and-expands-brazilian",
+      "companyId": "planet-labs",
+      "companyName": "Planet Labs",
+      "category": "satellite",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "Planet Labs PBC (PL) Renews and Expands Brazilian Federal Police Contract - TradingView",
+      "description": "Press release / announcement from Planet Labs",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZU9qU213WHlvd3pubDFVWmVLS3JwSTZYUVV0bEFneEtEbzRIMzl1RWkzQ1RUM3FGVHRLMTFNeExrVFI3S25XQkhQTFBtNkF5YnRkcjFFTEpXZWhuYVVhamh5TXRRZGkxSldIVDBTYk5Lc2dGY2xLdHBjT3c0Y2ZNbkFxSHl3U1dBSnA0UUY4eFVGd3FNekNsU0RzSGo2LWxmNXV0TGpjSXh2Zm9XQWpTUTgyUGdHVDNrNS1zcUZncm9GOGI1UmxKdm5wODQ1Zw?oc=5",
+      "publishedAt": "2026-12-14T14:25:00+00:00",
+      "fetchedAt": "2026-12-15T07:16:09.220819+00:00"
+    }
+  ],
+  "generatedAt": "2026-12-15T07:17:49.549547+00:00",
   "periodHours": 28,
-  "count": 0
+  "count": 1
 }
