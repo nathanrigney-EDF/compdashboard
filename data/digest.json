@@ -1,20 +1,33 @@
 {
   "articles": [
     {
-      "id": "planet-labs-pr-planet-labs-pbc--pl--renews-and-expands-brazilian",
-      "companyId": "planet-labs",
-      "companyName": "Planet Labs",
+      "id": "l3harris-pr-l3harris-receives--6b-foreign-military-sales-contr",
+      "companyId": "l3harris",
+      "companyName": "L3Harris Technologies",
       "category": "satellite",
       "source": "press_release",
       "sourceName": "Press Release",
-      "title": "Planet Labs PBC (PL) Renews and Expands Brazilian Federal Police Contract - TradingView",
-      "description": "Press release / announcement from Planet Labs",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZU9qU213WHlvd3pubDFVWmVLS3JwSTZYUVV0bEFneEtEbzRIMzl1RWkzQ1RUM3FGVHRLMTFNeExrVFI3S25XQkhQTFBtNkF5YnRkcjFFTEpXZWhuYVVhamh5TXRRZGkxSldIVDBTYk5Lc2dGY2xLdHBjT3c0Y2ZNbkFxSHl3U1dBSnA0UUY4eFVGd3FNekNsU0RzSGo2LWxmNXV0TGpjSXh2Zm9XQWpTUTgyUGdHVDNrNS1zcUZncm9GOGI1UmxKdm5wODQ1Zw?oc=5",
-      "publishedAt": "2026-12-14T14:25:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:09.220819+00:00"
+      "title": "L3Harris Receives $6B Foreign Military Sales Contract Extension for Mission-Critical Communications - L3Harris\u00ae Fast. Forward.",
+      "description": "Press release / announcement from L3Harris Technologies",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXViTkwweGtzWkFUaGFfYmJ2R1BkZHA5bE9wZGhPNTZyM3NwOEhmRnZNd1RKdWo0djN4dkY0VHNCbTFYTWpXSGUyWkpJWkZ5R2ZjUG5JYkVVbzgxWHJwUWxtZ202YWNBQW0xeVM1T25XNGZud1gxVDRGOTU3SThheElfVmhNVHA2MmJiSHRoYU5QQ3hqRUZRUkk3QlkwVi1fckVfQVRJYkdCeC14R3lKVGo3c2k3NVgwOHc?oc=5",
+      "publishedAt": "2026-12-15T15:13:41+00:00",
+      "fetchedAt": "2026-12-16T04:40:05.105382+00:00"
+    },
+    {
+      "id": "vantor-geoint-pr-nga-awards-vantor-contract-to-deliver-high-resolut",
+      "companyId": "vantor-geoint",
+      "companyName": "Vantor",
+      "category": "geoint",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "NGA Awards Vantor Contract to Deliver High-Resolution 3D Terrain Content in Support of Three U.S. Combatant Commands - StreetInsider",
+      "description": "Press release / announcement from Vantor",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeEYzVk9XeE11TkhQTkhkYzhjTkZ0cU9WcUVEX1NLTkw4RG44R1d0WldsS0lYQTc1Wkh5Q1F0WkVRZzBoazBsbWx1UXFoYUQ4d2lTMjJqLW5PQzk3cE1VX2RoRkpmZHI2Wk83Zm5tMWhsRGt6azQwZ0Q0MjEwdGRLaWR0NEllanlUSDVQNFhxY2lzbEZSa0dFcVRRSEZuTDBUeVEzcko2UkFlV3o1ZlEwU3hBZ0N6WDMzd24tZEdWcTQwajQ1akxBdGx5STluOVJ2b1l2X1VRNTZRZE5uMU5TcFN1ZUJOVVd0S2FaWE5DX1d1TWgxUWxGaFpEdFVjZHlUSE0wbg?oc=5",
+      "publishedAt": "2026-12-15T10:25:38+00:00",
+      "fetchedAt": "2026-12-16T04:40:41.098912+00:00"
     }
   ],
-  "generatedAt": "2026-12-15T07:17:49.549547+00:00",
+  "generatedAt": "2026-12-16T04:41:00.021694+00:00",
   "periodHours": 28,
-  "count": 1
+  "count": 2
 }

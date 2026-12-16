@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "id": "l3harris-pr-l3harris-receives--6b-foreign-military-sales-contr",
+      "companyId": "l3harris",
+      "companyName": "L3Harris Technologies",
+      "category": "satellite",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "L3Harris Receives $6B Foreign Military Sales Contract Extension for Mission-Critical Communications - L3Harris\u00ae Fast. Forward.",
+      "description": "Press release / announcement from L3Harris Technologies",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXViTkwweGtzWkFUaGFfYmJ2R1BkZHA5bE9wZGhPNTZyM3NwOEhmRnZNd1RKdWo0djN4dkY0VHNCbTFYTWpXSGUyWkpJWkZ5R2ZjUG5JYkVVbzgxWHJwUWxtZ202YWNBQW0xeVM1T25XNGZud1gxVDRGOTU3SThheElfVmhNVHA2MmJiSHRoYU5QQ3hqRUZRUkk3QlkwVi1fckVfQVRJYkdCeC14R3lKVGo3c2k3NVgwOHc?oc=5",
+      "publishedAt": "2026-12-15T15:13:41+00:00",
+      "fetchedAt": "2026-12-16T04:40:05.105382+00:00"
+    },
+    {
+      "id": "vantor-geoint-pr-nga-awards-vantor-contract-to-deliver-high-resolut",
+      "companyId": "vantor-geoint",
+      "companyName": "Vantor",
+      "category": "geoint",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "NGA Awards Vantor Contract to Deliver High-Resolution 3D Terrain Content in Support of Three U.S. Combatant Commands - StreetInsider",
+      "description": "Press release / announcement from Vantor",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeEYzVk9XeE11TkhQTkhkYzhjTkZ0cU9WcUVEX1NLTkw4RG44R1d0WldsS0lYQTc1Wkh5Q1F0WkVRZzBoazBsbWx1UXFoYUQ4d2lTMjJqLW5PQzk3cE1VX2RoRkpmZHI2Wk83Zm5tMWhsRGt6azQwZ0Q0MjEwdGRLaWR0NEllanlUSDVQNFhxY2lzbEZSa0dFcVRRSEZuTDBUeVEzcko2UkFlV3o1ZlEwU3hBZ0N6WDMzd24tZEdWcTQwajQ1akxBdGx5STluOVJ2b1l2X1VRNTZRZE5uMU5TcFN1ZUJOVVd0S2FaWE5DX1d1TWgxUWxGaFpEdFVjZHlUSE0wbg?oc=5",
+      "publishedAt": "2026-12-15T10:25:38+00:00",
+      "fetchedAt": "2026-12-16T04:40:41.098912+00:00"
+    },
+    {
       "id": "planet-labs-pr-planet-labs-pbc--pl--renews-and-expands-brazilian",
       "companyId": "planet-labs",
       "companyName": "Planet Labs",
@@ -11,7 +37,33 @@
       "description": "Press release / announcement from Planet Labs",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZU9qU213WHlvd3pubDFVWmVLS3JwSTZYUVV0bEFneEtEbzRIMzl1RWkzQ1RUM3FGVHRLMTFNeExrVFI3S25XQkhQTFBtNkF5YnRkcjFFTEpXZWhuYVVhamh5TXRRZGkxSldIVDBTYk5Lc2dGY2xLdHBjT3c0Y2ZNbkFxSHl3U1dBSnA0UUY4eFVGd3FNekNsU0RzSGo2LWxmNXV0TGpjSXh2Zm9XQWpTUTgyUGdHVDNrNS1zcUZncm9GOGI1UmxKdm5wODQ1Zw?oc=5",
       "publishedAt": "2026-12-14T14:25:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:09.220819+00:00"
+      "fetchedAt": "2026-12-16T04:39:16.348557+00:00"
+    },
+    {
+      "id": "recorded-future-welcome-to-the-world-of-spook-monopolies--cia-goes",
+      "companyId": "recorded-future",
+      "companyName": "Recorded Future",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Nakedcapitalism.com",
+      "title": "Welcome to the World of Spook Monopolies: CIA Goes to Work for AI as Trump Guts Antitrust",
+      "description": "Examining the push across all fronts for more monopoly power, including enlistment of the spooks.",
+      "url": "https://www.nakedcapitalism.com/2026/12/welcome-to-the-world-of-spook-monopolies-cia-goes-to-work-for-ai-as-trump-guts-antitrust.html",
+      "publishedAt": "2026-12-14T11:00:07Z",
+      "fetchedAt": "2026-12-16T04:37:31.541521+00:00"
+    },
+    {
+      "id": "recorded-future-k-m---the-fast-track-election--the-mountain-and-th",
+      "companyId": "recorded-future",
+      "companyName": "Recorded Future",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Protothema.gr",
+      "title": "K.M., the fast-track election, the mountain and the \u201cChristmas choreography\u201d: what his ministers are telling him and what is happening within New Democracy",
+      "description": "Hello. I will not be breaking any new ground by saying that, in politics, time does not work in the same way as it does in any other ordinary context, and that things which can happen in the space of a week might not happen in an entire year. So, political de\u2026",
+      "url": "https://en.protothema.gr/2026/12/14/k-m-the-fast-track-election-the-mountain-and-the-christmas-choreography-what-his-ministers-are-telling-him-and-what-is-happening-within-new-democracy/",
+      "publishedAt": "2026-12-14T08:02:43Z",
+      "fetchedAt": "2026-12-16T04:37:31.541542+00:00"
     },
     {
       "id": "recorded-future-is-your-bank-password-safe--understanding-quantum",
@@ -37,7 +89,7 @@
       "description": "Press release / announcement from Palantir Technologies",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWFNfOTFCdjRoVjV2MHRIamhoMjU4cnN2bFpiSC1yWkV4WHZ4M0pUSElBMVQ4elVQb0hHNVE0MHYwMUlXbGYyM00wOUJaR1NlQUIyR3ZidjJvandhQTk3MHUtSWk0cnBtVU1Bc2U2VDBkelhjcDlUeUo2RVlXNHJXNmR6MWtRSGNmZHV6ZDllc1pvcG9YVkdNVVdidjNjYjh0YzJjRkJOOW1QOVZUc2QzNjZRbUwzNE03U2Vkc25ZR1ZCRkFvX2FHM0d0S29idHI2TlE?oc=5",
       "publishedAt": "2026-12-11T21:02:54+00:00",
-      "fetchedAt": "2026-12-15T07:14:23.066810+00:00"
+      "fetchedAt": "2026-12-16T04:37:26.416486+00:00"
     },
     {
       "id": "recorded-future-vitalik-buterin-on-ethereum-beyond-crypto-gains",
@@ -76,7 +128,7 @@
       "description": "Press release / announcement from Palantir Technologies",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQXp5Rml6aTZ3M2VMYjZXZ2I0RzJKRms2TkF6QnJPQ00tbzRIdGRkTFp4WFdTZjNITzA3NDNpZjVabTFLX3dCRW81NkhqUFl6RWlEcjllTW9HTHd4cDYtVTIyRDFCOV94V29ZdkJnOHJTMWVHYm1udVpaNlJXUFZaWTBUN3FTdW9hQzlFU2FZOWVsSUVDNldZQ1pkUlRtbzFENENYanJITlEwcGRqNVBhZjllMkQtUFZxVXdqbWxSZzBSckhzTU9KVFhWcw?oc=5",
       "publishedAt": "2026-12-10T21:51:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:23.066839+00:00"
+      "fetchedAt": "2026-12-16T04:37:26.416511+00:00"
     },
     {
       "id": "satellogic-rss-planet-signs--450-million-agreement-in-europe---qu",
@@ -128,7 +180,7 @@
       "description": "Press release / announcement from Wyvern",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJnZk1NNXRnUmRzekZobkpMVG5WbVpmcmg4bWtCalBLZ1ZwOFBIYnBfMmRFaXpQNEdrWEFtbXJLS1h4Y0l0TTBNWDZucUFTX01QOENGaHNfeWw2a1JCVlltTVpYS0tvRXFqZHhBbTY5SEIyUHNqVE5ad2ZVWlB5bEdfOG1Zem9SbVFaOUxrMzdETXNRSURQVktWclo?oc=5",
       "publishedAt": "2026-12-10T17:12:05+00:00",
-      "fetchedAt": "2026-12-15T07:17:43.936405+00:00"
+      "fetchedAt": "2026-12-16T04:40:38.463733+00:00"
     },
     {
       "id": "palantir-the-democratic-international--oligarchy-against-ol",
@@ -167,7 +219,7 @@
       "description": "A government agency agreed to buy an operating Earth-imaging satellite already in orbit.&nbsp;&nbsp;StockTitan",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdjVDWGRlX2J5ZXFhZTBESzNqakkwanFITmJScDVvVFJwMWtud1psXzRpODVuY1BnZEIzRHlFU01YTW1yXzFzNWNCM282RjhQbUhac2dZNkNINkdEZHktUUJVWnRnVEFQU0NkS0duZThuV3luVHNWRHhwcko5NzB5dFdSUWVnMU1xNjV6d0Rmc2ExZHVJNWUzRmE3NmJfN05YTTR1TVVSXzZDUjNkYVhuSEU0cnRHVk5iR005QQ?oc=5",
       "publishedAt": "2026-12-10T13:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:35.632712+00:00"
+      "fetchedAt": "2026-12-16T04:39:58.543520+00:00"
     },
     {
       "id": "satellogic-pr-press-release--satellogic-signs--13-million-agreem",
@@ -219,7 +271,7 @@
       "description": "Press release / announcement from L3Harris Technologies",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2I3Y1FmendMTVRtZTlZVF93eEhCQlpDYTlBWVo1azJOdFRFb2JIanZUeEJRdWYxMlRTODFtV1BJUGNjUUx2OURUWjl6Zlk3MXR6LUZtbUZxSmtrN0lHWUFfVEQ1d005aU5hemVXdVVWZFFweEs5MEI3Nnd5N2JZX1p0MjI5ZHpWT08xdUtJUnQ4WmtLY2JIZTJ1MlFHT18zX0Q1Ri1MYndoSi1RX3d4YkZtc3FaVVRPcVhWVHI1VQ?oc=5",
       "publishedAt": "2026-12-09T15:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:56.911976+00:00"
+      "fetchedAt": "2026-12-16T04:40:05.105406+00:00"
     },
     {
       "id": "cognyte-pr-press-release--cognyte-reports-strong-third-quarte",
@@ -232,7 +284,7 @@
       "description": "Press release / announcement from Cognyte",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHZUajJ0Z1pYVkxzN2pfU01TTGZiNVFQNFdlZW9rb0sxUGhXUXVwcmhRZUp2VF9EMDNRU2xQUEpQc2N4c0E5cV9tblZ5dEpJZ1RZR2gyeFc1aTA2Rm1aWk1zSjBHRXV6d0s5bnNUM0NQSHpBc2JWOGpfQmdKQUlEQ3pweEFzNXhvSDdGbmFSZkp0UUNTYk5MWGwxZExwQ1k4VlVhTFN3VU5HVVI4WTlENWRkYVI?oc=5",
       "publishedAt": "2026-12-09T12:31:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:43.053495+00:00"
+      "fetchedAt": "2026-12-16T04:38:02.615973+00:00"
     },
     {
       "id": "spire-global-pr-spire-global--spir--set-to-release-quarterly-earni",
@@ -245,20 +297,7 @@
       "description": "Press release / announcement from Spire Global",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEtMb29heG5MVllqNGJpaUQ0UDZHb0xCOHFOcWpseEFYZUVzSy1ZODN1eVZuV0ViQl82X0xYb3lRdmlXV2tJc1lrYmVmVW1yU2NZendLWXRUeDY2S1NISjN2UDF6TVplMlAyVXk5MVZINHhmNXZXUzJOUWNpSXhjYnpUQjd3UlA4NTFWMDdCcjR4OWk4RjVFZ2xLQTk3UXgwWnY0LUh0b3p4NmRBN3lpQXZDUVQ4a29XSzF6UGpfN2N4OGlra2c?oc=5",
       "publishedAt": "2026-12-09T06:31:21+00:00",
-      "fetchedAt": "2026-12-15T07:17:16.786486+00:00"
-    },
-    {
-      "id": "vantor-geoint-pr-vantor-launches-space-sentry-to-automate-space-obj",
-      "companyId": "vantor-geoint",
-      "companyName": "Vantor",
-      "category": "geoint",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats - Vantor",
-      "description": "Press release / announcement from Vantor",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YZGJLa3RpNkItUmxETWt0UFBVVy1XeHBPd2FBMDhZT0lxMHp1ckFTMmM5RXhqSV9CTHJFd1lTV2xkckRaMzJTUk8zc1EwQmJKWGZKUVJPTXNkUXNfN082d3kyTDF5RDNqRlpHaVZBekktUzhfSkE?oc=5",
-      "publishedAt": "2026-12-08T19:31:39+00:00",
-      "fetchedAt": "2026-12-15T07:17:46.337274+00:00"
+      "fetchedAt": "2026-12-16T04:40:25.286339+00:00"
     },
     {
       "id": "babel-street-trump-vowed-to-torch-biden-s-disinfo-machine--this",
@@ -274,6 +313,19 @@
       "fetchedAt": "2026-12-11T02:59:04.395421+00:00"
     },
     {
+      "id": "vantor-geoint-pr-vantor-launches-space-sentry-to-automate-space-obj",
+      "companyId": "vantor-geoint",
+      "companyName": "Vantor",
+      "category": "geoint",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats - AFP.com",
+      "description": "Press release / announcement from Vantor",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFpEcmpFRGZqdGhIRWJKQ3ZBdExDWExfbk1FWm1WWWMyb0l3ekR6RnRrS3V4Si1jNEJnMDdtaV91eDJGaGNPSVEzS0d6U2dyRkM5TnoxU0FKMTVwYXpOZ0JwWFEwRDBSbUNHS3N3NEIxbkdneXNvOTcxWFM2Q2RkN0dZTU00SWF5RzdFVHdhZXlhLTdEYzJMMERGWG5Kb2xORnFLaGJyNG1RdTBYWXF1dVFmaFNYbTc2TWpzZTln?oc=5",
+      "publishedAt": "2026-12-08T15:28:00+00:00",
+      "fetchedAt": "2026-12-16T04:40:41.098925+00:00"
+    },
+    {
       "id": "l3harris-pr-l3harris-receives--544m-contract-to-deliver-viper",
       "companyId": "l3harris",
       "companyName": "L3Harris Technologies",
@@ -284,7 +336,7 @@
       "description": "Press release / announcement from L3Harris Technologies",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUw0cC03TlVIMjZDWnV1cXR5UDl6VVJ0Z2d2Slp3bkhxeHNJd1JRZi1kSTE1eVg3ZU5LTGpOeHZiY09KdVFSMlY5ak11ZmFfUXVnTDVoVGJpaVg0WDAtY2NZdnRSYlZ4dFR6VEZCRnBZbHlEOFNjTTFobk9BUnBjdHY3TEFlYXg5NFhLQllSaW8zZF84VTlnM28xYXJYQmMtR0lyeldITjRjYVNBcThBcHdnaDRDd3p0MlVj?oc=5",
       "publishedAt": "2026-12-08T15:22:19+00:00",
-      "fetchedAt": "2026-12-15T07:16:56.911999+00:00"
+      "fetchedAt": "2026-12-16T04:40:05.105431+00:00"
     },
     {
       "id": "recorded-future-how-trump-became-a-crypto-billionaire-and-stiffed",
@@ -311,6 +363,19 @@
       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015001",
       "publishedAt": "2026-12-08T14:00:00Z",
       "fetchedAt": "2026-12-11T02:59:06.860140+00:00"
+    },
+    {
+      "id": "palantir-rss-palantir-usg-cto-aki-jain-wins-2026-wash100-award",
+      "companyId": "palantir",
+      "companyName": "Palantir Technologies",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "Palantir USG CTO Aki Jain Wins 2026 Wash100 Award - Wash100",
+      "description": "Palantir USG CTO Aki Jain Wins 2026 Wash100 Award&nbsp;&nbsp;Wash100",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EOGZCQzNoWDVSUEQyUnVUcnhBb1EzclhNcElMRlFqeG9mTkptNGFXMUpUWDJwam9PeXVBY3JpcS12RHRSZGlfMkhfQXlHZUNyTFpYeXk2bHljZw?oc=5",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "fetchedAt": "2026-12-16T04:37:24.911741+00:00"
     },
     {
       "id": "palantir-us-defense-tech-boom-heads-for-shakeout-as-startup",
@@ -375,7 +440,7 @@
       "description": "Press release / announcement from L3Harris Technologies",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmp1NkJoOHIyeFRDaUo4bDEyTVdQc083TkZSU28zSndKVUdId3llLS1UZ2c5S2lIc01ma1hvckE0dHJXaFVTTjZBbTU3UGluNlhoWkhjY1puY3NpQmQ5djJZOXhVYklxenZYR0c2WmV6dWtDSXlrcTJIY3Z4d0p2WktqeDhxQVlma0phTUtNOHp2OGZndm52aTJtaEE3M0VaZlhIeVBhcV9aWGtzUW1Z?oc=5",
       "publishedAt": "2026-12-07T15:03:55+00:00",
-      "fetchedAt": "2026-12-15T07:16:56.912024+00:00"
+      "fetchedAt": "2026-12-16T04:40:05.105445+00:00"
     },
     {
       "id": "recorded-future-weekly-climate-and-energy-news-roundup--717",
@@ -440,7 +505,7 @@
       "description": "Press release / announcement from Dataminr",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbW93SldJMEJjelFxMUJ4X3FlaVhNWk1nX2UwX19zcHBlTlBoaVBvVS1BWVlzYV96djFKWkVFNS1YcVJvU05QdUdzdHREMG8xSng5ZUpVVU13SWo5bHoyU2VCS1k1OW5FcXZBS0pGNF92cjlvVHNncndCbFhwelYxempqZG1jY0kwM0paLVdWMFFHU3Bpd3lYVlNsNnA5c3lXWV9ZQkRXa2EzS2N2NW5BZQ?oc=5",
       "publishedAt": "2026-12-06T10:47:25+00:00",
-      "fetchedAt": "2026-12-15T07:14:33.448394+00:00"
+      "fetchedAt": "2026-12-16T04:37:37.431214+00:00"
     },
     {
       "id": "recorded-future-ai-driven-market-crash-could-impact-global-growth",
@@ -518,7 +583,7 @@
       "description": "Cognyte Gears Up for Q3 Earnings: Here's What Investors Can Expect&nbsp;&nbsp;TradingView",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2pCeHBzdkw0LWx0NUU4N3ZHZDRiY1Jqb1YtT2gtZ3VTMGw1cnppdFNRMnVsWS15YnFPWU5ENW5CR29LeTBHQ1piYVdiMTA2bXFESEVUQnlzenl2X3dWYnI0Z0xpMGFSZFRHWGlteXBRNm1CRVFTUlVkckhuY3RoeDZkNXBPODdCdkRpTi10V1pRcG9ENG1JOW1RSDZvNG9Zb1NQdDlOZGdaQ2ZydEhNV1oyYVBfQnFob1RBaWRR?oc=5",
       "publishedAt": "2026-12-04T13:23:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:41.755320+00:00"
+      "fetchedAt": "2026-12-16T04:38:01.435707+00:00"
     },
     {
       "id": "l3harris-pr-l3harris-expands-partnership-to-advance-tomahawk-p",
@@ -596,7 +661,7 @@
       "description": "Poland is bringing Palantir into every military branch&nbsp;&nbsp;TechRadar",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWVFkOTJXWlVEaThpNWk5SWpxZVhlekwyVHhackl6TGRvZWdZTjJiWjdUcVZOdFl6bXI4NTFQX3BQUzR2VlJIejkyTkFCZ1BBMFlxZTBvN3lBYl9VZGhjZUE0OTlaTVJxd2tWOC04eU9kMXdvVXgyTWtUSkZvZVF3cVN4QmszemNQNmExOHNzRDFkaGZvREMtUXdvandkdFVFMkg1LU1hWXZaWHFMWmNxRTgzMVpjUVV4ekxhblRrNUtMNURMZGtvWkNIdFRkX3E1eXZQcmh2aDYzT0V4aVJN?oc=5",
       "publishedAt": "2026-12-03T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:21.773113+00:00"
+      "fetchedAt": "2026-12-16T04:37:24.911679+00:00"
     },
     {
       "id": "planet-labs-pr-planet-labs-pbc--pl--set-to-release-quarterly-earn",
@@ -690,19 +755,6 @@
       "fetchedAt": "2026-12-07T23:29:36.109319+00:00"
     },
     {
-      "id": "palantir-rss-palantir-usg-cto-aki-jain-wins-2026-wash100-award",
-      "companyId": "palantir",
-      "companyName": "Palantir Technologies",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "Palantir USG CTO Aki Jain Wins 2026 Wash100 Award - Wash100",
-      "description": "Palantir USG CTO Aki Jain Wins 2026 Wash100 Award&nbsp;&nbsp;Wash100",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EOGZCQzNoWDVSUEQyUnVUcnhBb1EzclhNcElMRlFqeG9mTkptNGFXMUpUWDJwam9PeXVBY3JpcS12RHRSZGlfMkhfQXlHZUNyTFpYeXk2bHljZw?oc=5",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:21.773178+00:00"
-    },
-    {
       "id": "recorded-future-the-unfolding-jensen-huang-scandal--a-timeline---t",
       "companyId": "recorded-future",
       "companyName": "Recorded Future",
@@ -778,7 +830,7 @@
       "description": "Press release / announcement from Wyvern",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qS05EX0Q4dkRHdFpYMmZOQ0NNcTFFUUtoNF9HNHJzdG1KVkpud1I0MldQX0RxN29WMzNoWHZfUk9mSGFYZlJtb0stbi1EM2xKQjR1ZGdPMzU3MjlDRnh4cWktc1BLeUtOZlhndWcxUlN4QVE?oc=5",
       "publishedAt": "2026-12-01T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:17:43.936427+00:00"
+      "fetchedAt": "2026-12-16T04:40:38.463761+00:00"
     },
     {
       "id": "heo-rss-nro-expands-blacksky-eocl-contract-with-the-additi",
@@ -791,7 +843,7 @@
       "description": "NRO Expands BlackSky EOCL Contract with the Addition of Gen-3 Assured Access Services&nbsp;&nbsp;Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHlxbDYyeHZSRkhScVdPYjRXVVEwZm50WVNfWUUxS21obDNoTFhCSXhUclRRdV9PY01EdkxCSlpBMjZqb1cteGpEOV9wckVrLXVwVC1mOXZqSzZlS2oyVU9wMVpMOGx4TDhXSjM1MzJ2SlByUFZfczVienZKdkpVeGxXX2tGelNtaS1TaThIam4taEsxNEFxX1M2QQ?oc=5",
       "publishedAt": "2026-12-01T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:38.111762+00:00"
+      "fetchedAt": "2026-12-16T04:40:01.098889+00:00"
     },
     {
       "id": "cognyte-rss-open-source-intelligence-market-size--share---indu",
@@ -804,7 +856,7 @@
       "description": "Open Source Intelligence Market Size, Share | Industry Trends, 2035&nbsp;&nbsp;Market Research Future",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHkwNnZ5OVlGZzZhQmc4a3BxaGZaVnlyTkZTQ1UzbmtRZjdwVmpoa1hMRkJ0MElmSDBZYnVEams3dldmQTJva0NCOHR3VjJSMzQ3aGtmcDFaMjlwbkNKcjZIeThXUHRGZ2xHRzZXckd6QUZUWV9FRzFjSkRjREsybFRUclhIb2ho?oc=5",
       "publishedAt": "2026-12-01T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:41.755364+00:00"
+      "fetchedAt": "2026-12-16T04:38:01.435781+00:00"
     },
     {
       "id": "palantir-poland-signs--300-million-deal-for-palantir-battle",
@@ -818,19 +870,6 @@
       "url": "https://www.naturalnews.com/2026-12-01-poland-signs-agreement-for-palantir-battlefield-ai.html",
       "publishedAt": "2026-12-01T06:00:00Z",
       "fetchedAt": "2026-12-04T18:36:47.298217+00:00"
-    },
-    {
-      "id": "shadowdragon-rss-shadowdragon--receives-frost-and-sullivan-s-2026-g",
-      "companyId": "shadowdragon",
-      "companyName": "ShadowDragon",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "ShadowDragon\u00ae Receives Frost and Sullivan\u2019s 2026 Global Transformational Innovation Leadership Recognition - Business Wire",
-      "description": "ShadowDragon\u00ae Receives Frost and Sullivan\u2019s 2026 Global Transformational Innovation Leadership Recognition&nbsp;&nbsp;Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVlBaWHZUWDdHVmpYTTVmT01RQjZIdEpfZEY2bmR0WDZfUnVoZVJOMk1FM3VLaGY5U1JPcWRTMFZXQS1McTlhbXE2VjRCYzRBLTM2ekdmYjZHUFUzTHZBX1dleHJXLUgyT2FXalhKb28yeWNsRnlabUduZTk3eDNlS1F6TnhFTWVkYThCZ3ExWWpjTHdoVERydUZWZE1Sa0JiTmdFRVk3ejI4UXVfSEU5dDd1bDRua0tXajc3RXlQM0N0QVJsR1VwVGFqNVRwLTdHYXpYQ0Vwb3QtR1k1SE9hZW93NFRxWERQUWtESUc5U3A0ck0?oc=5",
-      "publishedAt": "2026-11-30T16:32:00+00:00",
-      "fetchedAt": "2026-12-07T23:30:07.856023+00:00"
     },
     {
       "id": "iceye-rss-sweden-expands-iceye-partnership-to-strengthen-sov",
@@ -857,6 +896,32 @@
       "url": "https://activistpost.com/creative-destruction-9-11-enron-and-american-bitcoin/",
       "publishedAt": "2026-11-30T14:00:00Z",
       "fetchedAt": "2026-12-03T12:12:31.489699+00:00"
+    },
+    {
+      "id": "shadowdragon-rss-shadowdragon--receives-frost-and-sullivan-s-2026-g",
+      "companyId": "shadowdragon",
+      "companyName": "ShadowDragon",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "ShadowDragon\u00ae Receives Frost and Sullivan\u2019s 2026 Global Transformational Innovation Leadership Recognition - Business Wire",
+      "description": "ShadowDragon\u00ae Receives Frost and Sullivan\u2019s 2026 Global Transformational Innovation Leadership Recognition&nbsp;&nbsp;Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVlBaWHZUWDdHVmpYTTVmT01RQjZIdEpfZEY2bmR0WDZfUnVoZVJOMk1FM3VLaGY5U1JPcWRTMFZXQS1McTlhbXE2VjRCYzRBLTM2ekdmYjZHUFUzTHZBX1dleHJXLUgyT2FXalhKb28yeWNsRnlabUduZTk3eDNlS1F6TnhFTWVkYThCZ3ExWWpjTHdoVERydUZWZE1Sa0JiTmdFRVk3ejI4UXVfSEU5dDd1bDRua0tXajc3RXlQM0N0QVJsR1VwVGFqNVRwLTdHYXpYQ0Vwb3QtR1k1SE9hZW93NFRxWERQUWtESUc5U3A0ck0?oc=5",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "fetchedAt": "2026-12-16T04:37:41.343378+00:00"
+    },
+    {
+      "id": "vantor-rss-satellite-data-services-market-size--share---growt",
+      "companyId": "vantor",
+      "companyName": "Vantor (fmr. Maxar)",
+      "category": "satellite",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "Satellite Data Services Market Size, Share | Growth [2026-2034] - Fortune Business Insights",
+      "description": "Satellite Data Services Market Size, Share | Growth [2026-2034]&nbsp;&nbsp;Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXpmMkhFckR2RlltUGM5LVNrLUpUWEYwMmZWeUF3ZDVMRGZjWHQ0ZnpwVEhuUTd2ZFcxc3BJUmNRUlk4TUVGLWN0X3E2ZnhtUGU3bkx0YUhRR0dkSWdCVzg3cTFtdWRBN3JBUWU5T1BNWTZabWVnNmJINTEzcEoyekFrQQ?oc=5",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "fetchedAt": "2026-12-16T04:39:12.482905+00:00"
     },
     {
       "id": "recorded-future-week-in-review--exploited-microsoft-entra-connect",
@@ -895,7 +960,7 @@
       "description": "Why Is Palantir Technologies (PLTR) Signing A Defense Software Deal In Poland?&nbsp;&nbsp;Simply Wall St",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSlZyRXl5T1k0cUJZY2w4QTJ2aTBIcTlLd3hXN2tobWlOYi16X1VycndMX0l6eXBnX3oxVm1WX0VqTEhmUTZZNUJYek5scEJ4c0NEWnpLdGU5QmlLRTY0UlRLVEV2NWxkTXV4UUlFeDRDeE05T04zNVpVUHZQRkxlQ21hRDYwaTZVWWxNdWpjaXBsVFRiaVlfY0FxLThMaXFvSXN2MVN0Nk9XSnFFTDRtTFZsTjlFNDFYVGhJbHl3bXhSV2x1dlBrUUFrR3QxUUktaUVZYXlBRdIB3AFBVV95cUxPRGUyd3NpWk9QdzBwcHdEYkxQWEtsUi1qSFNrNzVxZkx1cXg5d0hVTWlfR05mQjF5M3FJSEdORUQ1QkZBcndCZ2h3RkxrMXlSYlBtSnpjbDEwWnFYNy1jdExmQjduWEFxbTNoakFKVTAyVmItUEtteWtUNS1jVDJWenJMSEdZZXdOQmxwXzRoeTk3QnZuUThVN0JheVZYVWFfQ0hIYUUxQk9FSVhDT1ppbUVxRUtXSkdPdFh0ZjBFTkk5SVkyY3kxXzN5NjJ3VURTM1ZSQXA1XzUzX0hD?oc=5",
       "publishedAt": "2026-11-28T08:00:00+00:00",
-      "fetchedAt": "2026-12-14T01:30:24.903768+00:00"
+      "fetchedAt": "2026-12-16T04:37:24.911757+00:00"
     },
     {
       "id": "palantir-rss-poland-signs-ai-defense-software-agreement-with-pa",
@@ -934,7 +999,7 @@
       "description": "Palantir Technologies (PLTR) Signed A Poland Defense Software Agreement&nbsp;&nbsp;Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQTBVdWFqRFFUWS1RNWFsTHgwS25MWWtuVmRDN2M3UGxKT0VDSHYyQ3dBOVc3anNMdjM4Z0NSZ3B0UGZGc3B3LTNPMXBpTlJoVWVUVEpvcl9sZmxOenpSR1E4YWNScHZ0a3cxT25rUEVwN1FNcXdKaVNKSUs3Y1ppcVRkNTllcFNkWERTWnpSM0k5N09wUHdxVVp2b3ViSlVSNE5Pc1U1bw?oc=5",
       "publishedAt": "2026-11-27T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:21.773039+00:00"
+      "fetchedAt": "2026-12-16T04:37:24.911651+00:00"
     },
     {
       "id": "bigbear-ai-rss-bigbear-ai-vs--cerebras-systems--which-artificial",
@@ -947,7 +1012,7 @@
       "description": "BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027?&nbsp;&nbsp;The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkxzVDhzQldQcHJ6X1dTclVrVTdweG9zbnBxWEdWZXNEMEVTQXdwV3haM0h1Rl8xcXM5S0kxRlJERUNiSXZ5ZDB6WmJYanRybDZtRzlPTWg3TVlsaWhNeW5FMkVibUtQQjl3MWUzQi1MNTRSLVZmcjFjbUJiQ3NWZnNoSG8zSnVPSE5MZHFsSW9IVVpSY0c5dEpoTXg4V3c1cWhGYkFycDZoTkNiYmtObmw0OVJSZkZlMXdkeWdoY0Y3OGFCNTRQWVFKOHI2b05IUWFOenlYTU15TVZR?oc=5",
       "publishedAt": "2026-11-27T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:39.372504+00:00"
+      "fetchedAt": "2026-12-16T04:37:43.918024+00:00"
     },
     {
       "id": "blacksky-rss-blacksky-acquires-epochgeo-to-expand-ai-powered-de",
@@ -986,7 +1051,7 @@
       "description": "BlackSky acquires EpochGeo to add AI analysis of signals data to its satellite imaging services&nbsp;&nbsp;Defence Industry Europe",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajJ5T0p4eHBUZjlCRC1mUFVVMEhyMjB4ZERhS3I3d1ZQY2tHYzJ4NzVyNENpYXE2MWxHdkF1Rm1UM1RFUzZpb3p3TUx5cEtxUWZUU0FqdWh6ZU53Rm9jODdmV25OUzN2cDBRODA5Ym10SGVGZUdyTkxxS1paeGFOX0d5TXB2R0h2MzZQZGh2X3JsQmNMTGUyZDU4Y0tkQkhJUVA3UHNHWG53NnkzZnRZM2drWVVfSG1VV2hpZUpxUWJvdw?oc=5",
       "publishedAt": "2026-11-26T22:34:47+00:00",
-      "fetchedAt": "2026-12-15T07:16:10.443575+00:00"
+      "fetchedAt": "2026-12-16T04:39:32.810519+00:00"
     },
     {
       "id": "recorded-future-rss-wie-strategische-threat-intelligence-zu-besseren-s",
@@ -1102,8 +1167,8 @@
       "title": "BlackSky Adds AI Analytics to Space-Based Intelligence With EpochGeo Acquisition - GovCon Wire",
       "description": "BlackSky Adds AI Analytics to Space-Based Intelligence With EpochGeo Acquisition&nbsp;&nbsp;GovCon Wire",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzUxNEx0THQ1S2pvVGFVbFp0Skx0X3ZuaVhCYV9xeTBMbXRmMDlJYTExcjFaRjA0RXlfYnhLX25FQURBUUpNREZXYXNZZER3QUpoVHVhVXd3RndXUHNJZEVnQUlldDVkZkd2Rk1XcFp4ckpoMm9taTRySzlTTnVOTEZRaFBLZUE?oc=5",
-      "publishedAt": "2026-11-25T10:58:59+00:00",
-      "fetchedAt": "2026-12-15T07:16:10.443609+00:00"
+      "publishedAt": "2026-11-25T08:00:00+00:00",
+      "fetchedAt": "2026-12-16T04:39:32.810483+00:00"
     },
     {
       "id": "satellogic-rss-blacksky-acquires-data-fusion-company-epochgeo-to",
@@ -1155,7 +1220,7 @@
       "description": "BlackSky Acquires Data Fusion Company EpochGeo To Enhance Solutions&nbsp;&nbsp;Via Satellite",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTU1sWDRNM05ZbkpxSDZuZmw1UjVOOGpVR3U4S2VoSGltNGFSTGVRZWtnVHUwbEN6aXVRVkVkZlpCMzBNWmZwRWdtMmFIWjNKclVWTUxUdlphbFdPTVNScnNsNFZmTkNxXzdqM1Nub1JodFMxWnV5QjMyTkVPOENtdGxGT1ZISGxEZDFoZjRySFZJRklzMU9SUnc2UFdhUDZ1RmNVaHdJbFZjZDFoS2dWcUR2c0hNajUwZEtsZEFOT0NyU3laNkVYcXJ3?oc=5",
       "publishedAt": "2026-11-24T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:10.443596+00:00"
+      "fetchedAt": "2026-12-16T04:39:32.810505+00:00"
     },
     {
       "id": "blacksky-rss-blacksky-acquires-epochgeo-to-expand-ai-powered-re",
@@ -1168,7 +1233,7 @@
       "description": "BlackSky Acquires EpochGeo to Expand AI-Powered Real-Time Intelligence Capabilities&nbsp;&nbsp;citybiz",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNVpjcHpmZ2w3VjNfZnlKSjNIS2pYd3lXaWdNaVRTY0lib0U0N2dQLV9JM254VEZfd2lKc0hVSEJlVWxBVG5QVWRDcE0zN0dBNTZ2UmI1U1JWblR1VHNuQ3M2TXhuNlpYbmpjRkRvU1hPc1JIaE1CQkdwaXd0WEpOai1zUU42ak5laHAzbkVQUjgtaEVxVWNMVmZLeFhBdnppckU0UWJaRWF6Qnd6RVptR2ZzVnZDYXdSTUNVZEhWSQ?oc=5",
       "publishedAt": "2026-11-24T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:10.443619+00:00"
+      "fetchedAt": "2026-12-16T04:39:32.810531+00:00"
     },
     {
       "id": "umbra-rss-blacksky-acquires-data-fusion-company-epochgeo-to",
@@ -1181,7 +1246,7 @@
       "description": "BlackSky Acquires Data Fusion Company EpochGeo To Enhance Solutions&nbsp;&nbsp;Via Satellite",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTU1sWDRNM05ZbkpxSDZuZmw1UjVOOGpVR3U4S2VoSGltNGFSTGVRZWtnVHUwbEN6aXVRVkVkZlpCMzBNWmZwRWdtMmFIWjNKclVWTUxUdlphbFdPTVNScnNsNFZmTkNxXzdqM1Nub1JodFMxWnV5QjMyTkVPOENtdGxGT1ZISGxEZDFoZjRySFZJRklzMU9SUnc2UFdhUDZ1RmNVaHdJbFZjZDFoS2dWcUR2c0hNajUwZEtsZEFOT0NyU3laNkVYcXJ3?oc=5",
       "publishedAt": "2026-11-24T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:30.735990+00:00"
+      "fetchedAt": "2026-12-16T04:39:38.015043+00:00"
     },
     {
       "id": "recorded-future-fg-unveils-five-year-drug-control-plan--seeks-emer",
@@ -1233,7 +1298,7 @@
       "description": "Umbra, ICEYE tout higher-resolution radar imaging with new satellites&nbsp;&nbsp;Breaking Defense",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcjBzSWVLei1Pa19KZy1Qb2ZoUVhiVnNsTXZXQzFUaDBxWV84aFFJS1VlbUQ0SnpwcjBha2lUWkZ6QWhLZlZHQnJaSVJJMTc2QkFkSjRYUzh4bnJOVnZnOVFqVkNYTU5CRHdOY0xTWWJMdEtuLXNWLWlRX0IwanBxY1l1T3l1bDdGMEE2c1Nfem5XZ01MZHZKdVdnOGVnZlluSnlJeWtKcTQ?oc=5",
       "publishedAt": "2026-11-23T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:30.735956+00:00"
+      "fetchedAt": "2026-12-16T04:39:38.014991+00:00"
     },
     {
       "id": "orbital-insight-rss-space-technology-market-size--share---growth-repor",
@@ -1259,7 +1324,7 @@
       "description": "Geospatial Intelligence Market Size, Share | Growth Report, 2034&nbsp;&nbsp;Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVNFR003cmNtRkVzckFZWWFGRkJrZ2pPQWlhWlMwTWxfMGgtaDdMaHZKU0k0Yks4MmMzU2dXdHg1b2lwRE5VbWpDM1pzLVE3emlrS3dzaFFRYkhHTnlMcmtIS1FZTThMbUZFdG02ZTZjZG9PcC00TlNZQV9iWDUtSmcyWQ?oc=5",
       "publishedAt": "2026-11-23T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:17:45.080176+00:00"
+      "fetchedAt": "2026-12-16T04:40:39.792835+00:00"
     },
     {
       "id": "google-geoint-rss-geospatial-intelligence-market-size--share---growt",
@@ -1272,7 +1337,7 @@
       "description": "Geospatial Intelligence Market Size, Share | Growth Report, 2034&nbsp;&nbsp;Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVNFR003cmNtRkVzckFZWWFGRkJrZ2pPQWlhWlMwTWxfMGgtaDdMaHZKU0k0Yks4MmMzU2dXdHg1b2lwRE5VbWpDM1pzLVE3emlrS3dzaFFRYkhHTnlMcmtIS1FZTThMbUZFdG02ZTZjZG9PcC00TlNZQV9iWDUtSmcyWQ?oc=5",
       "publishedAt": "2026-11-23T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:17:47.476882+00:00"
+      "fetchedAt": "2026-12-16T04:40:57.489241+00:00"
     },
     {
       "id": "orbital-insight-rss-geospatial-intelligence-market-size--share---growt",
@@ -1285,7 +1350,7 @@
       "description": "Geospatial Intelligence Market Size, Share | Growth Report, 2034&nbsp;&nbsp;Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVNFR003cmNtRkVzckFZWWFGRkJrZ2pPQWlhWlMwTWxfMGgtaDdMaHZKU0k0Yks4MmMzU2dXdHg1b2lwRE5VbWpDM1pzLVE3emlrS3dzaFFRYkhHTnlMcmtIS1FZTThMbUZFdG02ZTZjZG9PcC00TlNZQV9iWDUtSmcyWQ?oc=5",
       "publishedAt": "2026-11-23T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:17:20.351063+00:00"
+      "fetchedAt": "2026-12-16T04:40:29.368663+00:00"
     },
     {
       "id": "seerist-rss-state-of-the-forces--assessing-combat-power-in-the",
@@ -1298,7 +1363,7 @@
       "description": "State of the Forces: Assessing Combat Power in the Ukraine War&nbsp;&nbsp;Janes Defence Intelligence",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbWJDdFM5eHhuazRSOXVBNWhVN2tYWWxaeEZnRE94REQtV3owNnpIeHppMU9IY2FvMmJCbHlFRFpYV2FqS1otWWhvVVVTRU5OTndrTkRaT2F5T0c3bnV0ZmU1b191NmtvRVptemxOXy1jWHhuODJPMEx1Wmo1anBsWndjeTFTb1A0ck01X1VfQUlaNl93OXlxNVdMNWFGZE1mUklnY1JQQkplQlMyVDMwT3lER3JUM0c5QU5wTm5VZXk2YVdxWWhmUmFBX2d1aGFEZVRrcHFyUXFCeUk4U0NrTQ?oc=5",
       "publishedAt": "2026-11-23T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:21.739597+00:00"
+      "fetchedAt": "2026-12-16T04:38:27.187994+00:00"
     },
     {
       "id": "recorded-future-mass-destruction-of-weapons",
@@ -1337,7 +1402,7 @@
       "description": "BigBear.ai Stock Down 19.4% in a Month: Is Buying the Dip Too Risky?&nbsp;&nbsp;TradingView",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXFGbDg3ZGlZOHFla29pTXZ0T09yQ0RDMlg0aEgzUFg2S1daQWdyZ3FmdXd2VFlZTlRMZDVKekc3bGlyMS1EYkY3OU1XcmVveDVHQU04MzM0aElNYS1mSk5hUFZFRTdULUhNOWIwajE2R3BjaDlxakhGRWtvQzd0RjJ5X1pYTUhLTnZ0QmIzNVlPQjhkc3J1bmtHMUgtdi1TOGl2alpIZ1NqTFJIRloyelplVTZYMG9lWTNmQw?oc=5",
       "publishedAt": "2026-11-19T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:39.372537+00:00"
+      "fetchedAt": "2026-12-16T04:37:43.918061+00:00"
     },
     {
       "id": "satellogic-pr-common-space-selects-satellogic-to-build-the-first",
@@ -1376,7 +1441,7 @@
       "description": "Palantir's New Pitch&nbsp;&nbsp;Time Magazine",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UN0hWZFR4SFBxZWh5VHJWUllXM2hURFFNZTFSMzFBd013Y2s1LTd2MGoyLVZwcFVadVdmb2xHbnd2REE1R3hHeGVVcU5mNENaTzlRNUhkdklINGVBMlNQRm1ULUhBa25ZLTF6S2twa2hIdw?oc=5",
       "publishedAt": "2026-11-18T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:21.773081+00:00"
+      "fetchedAt": "2026-12-16T04:37:24.911696+00:00"
     },
     {
       "id": "babel-street-congratulations-to-wired-s-class-of-2026",
@@ -1480,7 +1545,7 @@
       "description": "Press release / announcement from Seerist",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVNlWjZ5NW1PVUIxRHk2VmctR3NVRmgxdjRwdVdLN2pUSDcxdE9qNEJrX1BVV1hoQ3R3aHQ0Mm9VUjRaZkpKMEh2WGpkaldQY3NyX2IwTlUzWi05SWtHMkJoc01FbTRJY1lVS2VyZUlOQko4eTEzNkhGakNNanlNY0tLUGtScXg3dHp1czlTaXZIdHNZSkxVQTk2alVRVndBWVBKaE05aw?oc=5",
       "publishedAt": "2026-11-16T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:22.837350+00:00"
+      "fetchedAt": "2026-12-16T04:38:28.331082+00:00"
     },
     {
       "id": "seerist-rss-seerist-awarded-position-on-fbi-specialized-osint",
@@ -1493,7 +1558,7 @@
       "description": "Seerist Awarded Position on FBI Specialized OSINT Tools IDIQ for Terrorism-Related Information&nbsp;&nbsp;GlobeNewswire",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNFdRQWZ5d0EzNXMwdkttRy1YZTZXNm5waGQ3SkpCVk9sN1dTTjV2VW04N2FLSUNKLXNNSWkwem5HeGFDaFVZY2FOVk0wTUZnODhLNVA1UHJsNTJVR0RVOWNVUzRheUduY0E2OGY2Smc1Ym9hRi1FSzA4MGduSGdLSnRwLUYyUVJGRk56NWl5WWR5UGw4ZFBWbk1waEl1ZDNXTVd5dXUxZWJWY2I3YWlCRHJrSUJiMWNZemlnOGhVOTBlSDU1Vk1jUHUtR2JBRWpLZkZobW9nRlFZMUVvcmFneVgwaW1TNUtGOFBPZDNicjNkd0VRZ2h5UnR3?oc=5",
       "publishedAt": "2026-11-16T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:21.739575+00:00"
+      "fetchedAt": "2026-12-16T04:38:27.187971+00:00"
     },
     {
       "id": "flashpoint-rss-dark-web-intelligence---threat-monitoring-market-s",
@@ -1506,7 +1571,7 @@
       "description": "Dark Web Intelligence & Threat Monitoring Market Size, 2034&nbsp;&nbsp;Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcE1FbC13RTV5ZWExU3lTejJkWnFoaFE4ZVlMZUZ0OWtvbVJOd2R4eUMwN2ktVFVHNXUwX05BZkt3bEFscUs4SWtHTTB0emVqb0tOdFZOMURtTy00eTVDUVN4TTVVcms1TUxCdlZWcFQ3bW1HQTBqNmlVTnRkeTFTeTZjRFoxZmdtN1VTWDBUNVZ5YU1wQ0pBS2dzd0Vodw?oc=5",
       "publishedAt": "2026-11-16T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:29.554753+00:00"
+      "fetchedAt": "2026-12-16T04:37:33.473097+00:00"
     },
     {
       "id": "seerist-rss-janes-x-seerist--military-and-risk-intelligence-in",
@@ -1520,19 +1585,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMmRaVnJrTGxpUzFfVUpwczZHbnhNMVZOTTlrYU9XQ19tcDdWbG1iZnFhbUZsb3d3YlNVZFFEalBEazd0N2NQQy1CaG16NGlOcHJaWjM0blNfQUpPcGxBY011VkppZS1QNUVZcElNN052eTI2NGt0RFZTYTRxNlRxa3BMVlZRek11Zk0xTGNHbnJrWVA0VFJ6Z1B0bmVZakYtZ0E5LTJXSXAzV1AwZkVuM2JrRktCcTBwbHd2aU1fTFF1MVVPcjRJY1pOdU1lMVZGaXh3cjlGX0ZFQWZNM3NJRElQRXYtdHdO?oc=5",
       "publishedAt": "2026-11-16T08:00:00+00:00",
       "fetchedAt": "2026-12-11T03:00:00.513668+00:00"
-    },
-    {
-      "id": "vantor-rss-satellite-data-services-market-size--share---growt",
-      "companyId": "vantor",
-      "companyName": "Vantor (fmr. Maxar)",
-      "category": "satellite",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "Satellite Data Services Market Size, Share | Growth [2026-2034] - Fortune Business Insights",
-      "description": "Satellite Data Services Market Size, Share | Growth [2026-2034]&nbsp;&nbsp;Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXpmMkhFckR2RlltUGM5LVNrLUpUWEYwMmZWeUF3ZDVMRGZjWHQ0ZnpwVEhuUTd2ZFcxc3BJUmNRUlk4TUVGLWN0X3E2ZnhtUGU3bkx0YUhRR0dkSWdCVzg3cTFtdWRBN3JBUWU5T1BNWTZabWVnNmJINTEzcEoyekFrQQ?oc=5",
-      "publishedAt": "2026-11-16T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:05.686447+00:00"
     },
     {
       "id": "orbital-insight-rss-remote-sensing-services-market-size--share--2026-2",
@@ -1610,7 +1662,7 @@
       "description": "Press release / announcement from Babel Street",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaUZKeUZNU29TZ0RPZ3N0T3pka1JJUnJYRG44LTBkMUxOZ2hDWHFpOG5kOGFqOUNfMFJ1WENwZUJFYUdqY0ppeGRtTjREaGNLN3BqOHV0U1J1MHVTVnR2NjQ1SGRNd3ZZbWs2dXNYRHFIeVl5NXNQazduSFlXTC1qVkJUdFVJaGVyYTEtZnRNZFQxSXlSZUpzaWhVMFhiQXliRFZMbVJQcjJhSTJWbkkyVDM2alRkUk1sUFNkbk94UzFvLWVsdlk2TzgxVU9wZXJ1S183X3dFdFJiRU84cHlMNERnUi1FY1E3dHBVNg?oc=5",
       "publishedAt": "2026-11-13T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:25.615118+00:00"
+      "fetchedAt": "2026-12-16T04:37:29.401877+00:00"
     },
     {
       "id": "recorded-future-microsoft-goes-down--millions-lose-access--how-man",
@@ -1662,7 +1714,7 @@
       "description": "Remote Sensing Satellite Market Size, Forecasts Report 2026-2035&nbsp;&nbsp;Global Market Insights",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRTRyQlV4NmVqQlJpaEFNWC1sMkhVMjVfWkp5eXhoODc4ZW1Lazl1U2xxbXkxcTJMZkdNQ0tHOTByNWwyZmw5bHcxSi11aGxpaEJZUnVSZjh6bEthVkpsM1NtdUNfb1QzcXBTR0R3YlRQT1MxWlZsUUU2a2tVbzVjY0J3?oc=5",
       "publishedAt": "2026-11-12T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:17:20.351130+00:00"
+      "fetchedAt": "2026-12-16T04:40:29.368685+00:00"
     },
     {
       "id": "recorded-future-the-democrats--blueprint-for-permanent-power",
@@ -1870,7 +1922,7 @@
       "description": "Russia Tests the Limits of Space Deterrence: The Threat to ICEYE Satellites and a New Dimension of Confrontation with NATO&nbsp;&nbsp;Robert Lansing Institute",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSFY5LTBLUXJKOUVPa2VyZURNU2ptSERuVnhpaF9aYmE5VksxUFV5Szc0WC15T0xDRlhtbEFRSHluR3k3ZUhwMktEZDVwbnJhUy12UGxzVWEyT2doYWhJeGpPSFVkREZhS3BCMWZVWVc0TXBMbEo5ZmU2MFBOSmJRZ3FUdld2b0JfYWZoXzFNV3RuWDZ4dUxRVDFNdHRheHZ0NHM4TDdzOXFDYndSaGg1aDhHanpuMllpSzdHeFhpdmdVNzNVUlNBUXBrSV84UEpuN09BY1UtVDF4ekNWUE9nelRERk84Y2ExWGRlc195Zk1rRDBJ?oc=5",
       "publishedAt": "2026-11-06T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:33.270471+00:00"
+      "fetchedAt": "2026-12-16T04:39:40.872463+00:00"
     },
     {
       "id": "umbra-pr--path-of-exile--covens-of-umbra-expansion-launches",
@@ -1883,7 +1935,7 @@
       "description": "Press release / announcement from Umbra",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVGxUb29mMWktTmxTR0VQUG9xNjN6R0I5a0h4OW5GNVpvdDVhOXJlZmR5Mk1GdTZUZ29FdDdGWjlFNHQwS3FiSGhvWGl4cHpjMkI5WC15cjBQQTE0dmhXb3VncmZ5aUttTmpQVjd3TWtUakY0TF9XbXVPNE16UlM2YjZXNmRwWGk4QU9FeFZ1NXEyaDhYMVV6ZlNHYlRsbjh6NnA0T0NNZTY2MDJybE9GdVlIRm5ZWUlMc24wSlpVQUJoTmQ3MXlpWGIwcDVlczEyckVUejM1b09pdmJ6OWl4S0MzTFlIc2xSY0tZNXY4MWdvbW8xOHpvUnRQbEtqT01IazlsUUptNWtKQ2R4RnBJ?oc=5",
       "publishedAt": "2026-11-06T08:00:00+00:00",
-      "fetchedAt": "2026-12-11T03:00:55.801576+00:00"
+      "fetchedAt": "2026-12-16T04:39:39.440913+00:00"
     },
     {
       "id": "umbra-pr-path-of-exile--covens-of-umbra-launches-november-1",
@@ -1896,7 +1948,7 @@
       "description": "Press release / announcement from Umbra",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUtvSVNwb2RhblpSdl9EcGJIRTJlNmsyOW52MDlJb1ZLMFBqV3ktQXJKb3hmaVBRODNncGw3MlE5NzBfVlJsU25KZWMzNDJIZkxZcmV0amVKSGZyM0IzcWxrdUJnYkFYWWNUbzkxeHdoMlRsOWFCaUdEY0VjWC10Y1ZHUlZoQVJMR1BMb1dLX2xEcGF3aGFzeExmcWpPUHZ6QWw4Q3JTQjZRV2JZ?oc=5",
       "publishedAt": "2026-11-06T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:32.031834+00:00"
+      "fetchedAt": "2026-12-16T04:39:39.440890+00:00"
     },
     {
       "id": "caci-rss-top-7-providers-of-osint-services-for-the-defence",
@@ -1909,7 +1961,7 @@
       "description": "Top 7 providers of OSINT services for the defence sector&nbsp;&nbsp;UkrMedia News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzFEdGJDWm5YTUdyMXVtckpRNnhWcV85Mld4d2M0NWlDUXNkUW5IUXpUYVhMSWxob2Y0MnNUaXZSQW1veWtNRXR5SUNPX3FCcTlWVHNHbEhIaWtwZ0Vsb0JSa0QtYUtWd1B6Wm9kWmdyR1Fmdk9GdDRtNmZDY0VuRXF4Rjc4eU1uem00NjJRbXE?oc=5",
       "publishedAt": "2026-11-06T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:59.209320+00:00"
+      "fetchedAt": "2026-12-16T04:38:04.084595+00:00"
     },
     {
       "id": "leidos-rss-top-7-providers-of-osint-services-for-the-defence",
@@ -1922,7 +1974,7 @@
       "description": "Top 7 providers of OSINT services for the defence sector&nbsp;&nbsp;UkrMedia News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzFEdGJDWm5YTUdyMXVtckpRNnhWcV85Mld4d2M0NWlDUXNkUW5IUXpUYVhMSWxob2Y0MnNUaXZSQW1veWtNRXR5SUNPX3FCcTlWVHNHbEhIaWtwZ0Vsb0JSa0QtYUtWd1B6Wm9kWmdyR1Fmdk9GdDRtNmZDY0VuRXF4Rjc4eU1uem00NjJRbXE?oc=5",
       "publishedAt": "2026-11-06T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:16.557090+00:00"
+      "fetchedAt": "2026-12-16T04:38:06.762205+00:00"
     },
     {
       "id": "recorded-future-how-accurately-did-science-fiction-stories-predict",
@@ -1974,7 +2026,7 @@
       "description": "Press release / announcement from Flashpoint",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdC1zcGY2Y09XRmhqWTZNNEZiQ1JxOFdyWElxbW4ydkwyWTZGQnRKWl9ETW1mTGdCVVhhRzM2UldEdFdYa0xSa2RTNHFtR3ZoOVVFSHFGQVJoOTZNY1BMV0t3aElVTVYwR1ZDUVk3NkhiNERNRk9QdnI4ZGltTUNxVXdkOXRMcjg4REx6MmM3ZWNKNC0teHZrcm84S3pSZmtTV2c?oc=5",
       "publishedAt": "2026-11-05T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:31.114193+00:00"
+      "fetchedAt": "2026-12-16T04:37:34.877517+00:00"
     },
     {
       "id": "iceye-rss-russia-stalked-iceye-satellite-to-26-meters--also",
@@ -2143,7 +2195,7 @@
       "description": "Seerist Reports Record Third Quarter 2026: Revenue Up 26%, Federal ARR Up 37%, EBITDA Expands&nbsp;&nbsp;GlobeNewswire",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUFUtT0FzV245aVk0NndsRUliczhQajBtU09CbUY3c1lNbC1VQXNIN2NGUmdTR2NJTTZadmxlMXBsT3VCS0FBbV9QNnVHNkl2SW1ud1N3eS1LZmw0T3dFS1ZBMzBMZjhDZ3ZEYWtUS016NXVDcV9LdlFGaDhpQ1NGQzlhYXJEZVpZTE50V0JYSDBZdXFUdGFvZjJLemJybGFsR1ZoTVVORnd5ZV9PVEt2VE51UzZfRTk1Mm9iTkNKaVJ6SEZaSzFOYl85WmFCb1RWTEh6Q0RMRk1lV2JJeHBBR01SbTdDSm5MRmJnS1FkV0prZw?oc=5",
       "publishedAt": "2026-11-02T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:21.739564+00:00"
+      "fetchedAt": "2026-12-16T04:38:27.187959+00:00"
     },
     {
       "id": "iceye-rss-poland-s-45-person-radar-startup-enters-germany-s",
@@ -2156,7 +2208,7 @@
       "description": "Poland's 45-Person Radar Startup Enters Germany's \u20ac1.7 Billion Spy Satellite System with Live AI&nbsp;&nbsp;Tech Times",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMDlhcHZzUjc1SVhCSXUtTnlDNlk3MnpxZVYweWM2ejZnM3Zad015Y09RdkdrelNXdnd1M25ObG4yR3RORmc1a0JpNVJyTktoUXJ2T2UwZ05nMC1GTFRYeUVoX3R3ZkstVWtaSWtURlhkQUoteGJNWlRKRU14T3lvTEEzZUZ3VHFQSHJoRDdLSURZV2gyUTNaSE5PSDF4WnFIYzE2VkJtNXAxS3VxeEFYZXNJbnVGeW9vUkVlaHpVQkYtanl1Vnh3TGF0UTZGX1pqX3JHMDNWQVJmaENXdmc?oc=5",
       "publishedAt": "2026-11-02T08:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:33.270449+00:00"
+      "fetchedAt": "2026-12-16T04:39:40.872438+00:00"
     },
     {
       "id": "satellogic-rss-3-defense-ai-stocks-riding-the-golden-dome-cloud-s",
@@ -2208,7 +2260,7 @@
       "description": "Press release / announcement from Leidos",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSC1zNS1lSl9JQXAweXFhR1gwLThzdlhsR3VpX29PVVpqZFBsZHBraWptSnVPaEljdVBHcnhyak9YbURkaGxfZ1Z1b0syRUEwRTFSeU4xUDFHRVN3dWpvRGVnSklyWXlZQTBtYUNwZW9XTnp3a2wxUGpYeTd6Um53c2ZYNmlieW56SjNyVTNCcWpWQlFpOF9sMk1Rb3BZS3QxcEE?oc=5",
       "publishedAt": "2026-10-30T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:17.925487+00:00"
+      "fetchedAt": "2026-12-16T04:38:08.029900+00:00"
     },
     {
       "id": "satellogic-rss-satellogic-secures-3-year-agreement-with-heo-for-n",
@@ -2234,7 +2286,7 @@
       "description": "Satellogic Secures 3-Year Agreement with HEO for Non-Earth Imaging&nbsp;&nbsp;Via Satellite",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHpOV25rSFRMa1RzWWhJRHZuYkt3MGdzRTBhakFpZ1pQMlB4RC1mc0dPSTc2T2U5aXh4em41R3VlZ3haOEl6VnVVZ0xrTnY3aDJvX3pUV2ZqS2dlUzI5UjRuX0k0bFhsbGlnNmVCcTd0eEJxMEw4ZXJackJCSFNlaVkzY3FRal9mWnZTWFhKYjNsTk9YTFd4VDIzV1hLYUVuOWwzR0E0X3RPSTdRRU9WZTFUOHNFdGZKYm4yMVcxdDRMaVNya1R0RQ?oc=5",
       "publishedAt": "2026-10-30T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:38.111741+00:00"
+      "fetchedAt": "2026-12-16T04:40:01.098852+00:00"
     },
     {
       "id": "recorded-future-the-houthi-threat-america-cannot-afford-to-ignore",
@@ -2390,7 +2442,7 @@
       "description": "Cognyte Awarded New Federal and State Law Enforcement Contracts, Expanding US Presence&nbsp;&nbsp;Business Wire",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWG9qUjRQdVh2TDRXMUg2V0phLW96cUZjQlhiTmJXNlQ1Znh5ZWFJd2Z6bWtBUWdueTlkelJvalVRVzNVS3VLWlpKYVczSWI2WUZ1eE9lWHRRYy1rWDlROF9waGt4amc3YXNxcDNDOHJHbW5vWGF0OVZpZGRHT2JtYjF6SHlEakdsZWFid1BCYWxiUktkdjBXRHo2M2s4bjJFM0lJcEVuckRQeXZZT1dpMlgtOXBLQXcwS1EzQVMwUjVtdTM5b2IxUFhFQVFlemNBOWhqX0dKMzdMdw?oc=5",
       "publishedAt": "2026-10-29T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:41.755412+00:00"
+      "fetchedAt": "2026-12-16T04:38:01.435805+00:00"
     },
     {
       "id": "bigbear-ai-rss-bigbear-ai-vs--booz-allen--which-government-ai-sto",
@@ -2412,11 +2464,11 @@
       "category": "satellite",
       "source": "news",
       "sourceName": "Google News",
-      "title": "Satellogic and HEO Sign Three-Year Non-Earth Imaging Agreement, Extending a Six-Year Working Relationship - GlobeNewswire",
-      "description": "Satellogic and HEO Sign Three-Year Non-Earth Imaging Agreement, Extending a Six-Year Working Relationship&nbsp;&nbsp;GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdTlfM250ZnRKdlJkSVVWYjBxQ0pXbTVPZlZkUERtcndadzVjbmF0M1RrT1Y1UnEyQm1nSXVMVUNiMk5RWFgyMWktNXduU2RJYkhaQ2U1UlNENTRVTzFiUE5Wc2RCdzNDNWlaZ2M2T2M5QUxkWVZKNm8xQ0tBR0lmY3lhcVdqbHpUYmlabVQ0ZFFzX2x3Ql9MdVJ2UHNra2Ixbjl5N3kyb3dBXzZJWGhob2pDWDE5U2dwaFlNMVhENWFXMzN5T0dabS1zdWFPaG90OV83a2RGV3FCblZteFZXQWhnRklvZDUtYVBwT25oQW5ZLWNMM0VrQ3QzUURsMlE3QnIyWDJxcw?oc=5",
+      "title": "Satellogic and HEO Sign Three-Year Non-Earth Imaging Agreement, Extending a Six-Year Working Relationship - Yahoo Finance",
+      "description": "Satellogic and HEO Sign Three-Year Non-Earth Imaging Agreement, Extending a Six-Year Working Relationship&nbsp;&nbsp;Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk5PM2lDN2txcXpObVBidmV5OTFhQTBURUx0aFpfVUh6RkNsZnhROTQxdTkzb3FjRktZRU5kVlFsUGNFZ21MNjRaS2M3T3J0UTRTTnM2SWxadnVTTTVtT2h5MFZPZ1d3MEMtcjhPVkFmdDN6QlMzZDhSdEI5SXBtOFhRcTFtV3A5TjBjNFlWUTRVUVZO?oc=5",
       "publishedAt": "2026-10-29T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:35.632775+00:00"
+      "fetchedAt": "2026-12-16T04:39:58.543506+00:00"
     },
     {
       "id": "cognyte-rss-following-protest--nypd-backs-out-of-deal-with-isr",
@@ -2429,7 +2481,7 @@
       "description": "Following protest: NYPD backs out of deal with Israeli company&nbsp;&nbsp;The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWpDMXNEUkRsemlQSVh6eUxEajh4Wng5bU5aenNiRUxzME9lTXZILUU4cGNuWGl1UnYtTmRjRHZZVHNKTDlBTUs2X0hGUnZUS0N0dEQ3LXJMX050NS1XWGlIc2h4SzZXMlVMeEpzdW5PcW5qSXc2SWJyM1pWSlJqenZvV2Exdw?oc=5",
       "publishedAt": "2026-10-29T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:41.755353+00:00"
+      "fetchedAt": "2026-12-16T04:38:01.435768+00:00"
     },
     {
       "id": "recorded-future-skeptical-science-new-research-for-week--44-2026",
@@ -2546,7 +2598,7 @@
       "description": "Press release / announcement from BigBear.ai",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV1pvQWRRTlRocHN6YUtjNXBRSUxzNkNBREZVbWJNR2RnMXNlMVFZYjlCQnVoWlBaWTlIUUJyZjQ4SFRLekE2dEhnZkdhS3VfZHNHMm9ob0laaE9oT0x2b0xmREFxUkxLLUlkWjUyOU1zSExDUUN1b2lWZk1VXzVsdTBQbkJyVXNCWmVCQlQyOHB0dXEtdDI0Zzg0eWlJZVFQUkJOMS10QXlkR3FuUHNLQUNJaTZjeVVMc1JqcWp0RmhmNEE2STB2Z2tLWkFaUnVwZEtud2tzYw?oc=5",
       "publishedAt": "2026-10-27T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:40.606376+00:00"
+      "fetchedAt": "2026-12-16T04:37:45.143916+00:00"
     },
     {
       "id": "palantir-health-research-agency-director-goes-on-administra",
@@ -2871,7 +2923,7 @@
       "description": "Cognyte Expands Military Footprint With $20+ Million Framework Agreement With Tier-1 Ministry of Defense&nbsp;&nbsp;Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRmxZdXdVVUJ4emNBay04azRPb0FJcjNBdlllNGRlUExFamo3UHhBVXJRRC1KR3E5LWo3ZGhiV1JsOGM3aDl6WC1aMk43QXdWZWdLdG05ZEh4SHJhU3ZHdHlHWFNIYkZwRE5ZNU5IeVczZkVsUDQ0aXpEeWxnX3p1c3pYTG1wNC1wbDBtV0ROY2ZVWmQyUmhOQ2RiVE9jb3g3SW4w?oc=5",
       "publishedAt": "2026-10-21T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:41.755341+00:00"
+      "fetchedAt": "2026-12-16T04:38:01.435753+00:00"
     },
     {
       "id": "cognyte-rss-a-defense-ministry-has-already-ordered-more-than",
@@ -3079,7 +3131,7 @@
       "description": "Armies, healthcare systems and intelligence services: 11 European countries already have multimillion-dollar contracts with Palantir&nbsp;&nbsp;EL PA\u00cdS English",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMDZKT2FpQ1NiUUF4Rk9Vd212dVRpYjA5amUzaXdtUXlCd2JDRmV0QTRBelZjeEVON0FuVVh3aHp1RkhwUGNRYVo2dHhNbHhUeTZjNHJ4Q0NfS3FTSXMtQk1CTlI2UVlJN1ZwTnNvTUlQaWVGak84Z0t1eHREZ1YwQmtJWi1MZkZfcW9jYnZBWEZhdGVHdDREcHJRVlBjQWYwd2pLa1dBbE9zNkdwS2VxbXM5dXpGU1F3NkNCUkZzYzNGWWpEZEE1azF0LTA3Sm1uUjZmM0lNOTFwYWJOVDRCOGdhR00wN2k4bVd5NmRfRDN2WXFlYXdtWGhSYnQ3OTZVdzlTV05pVnhmbGM2NHo2N2F3S2pKemQzYUJqZmVnRdIBswJBVV95cUxQdHY5eHBUUGZkWDR5MVMwc3NEZW9kYkdLTWo2MFp1VmppNjE2Rkt1LVZuN0hEOG1iMmtzM3hVeTJvYUtyZkhsTG5ndFVvektTcEE3NEQ4akFkaGppWmp6a3ZCMWdRVWkyRFN0YmhqQ1JBNGwzR1l6d0ttZi04NjN5bXhHbzBZWmRFejRid0VhLWxranpiNndlRVEzRUJTV0prbU5ScTNSa3dqM3pJanJOTEVhcnU2OEx5QTFrUU43MkxYNTVvYU81OERIQjZTSDZrdGFDRFEtNFV3bzVxTHZ2b3dkcmNsWDdtOXV0cWFGemM0b3RHS0h2WmJJODZjTGU2bU5rWk0tYzNlMVh1VV85a21PLWotUWlTUVJJbVdyamw4NGY1THhvYTNCUVRZQXFyX3RV?oc=5",
       "publishedAt": "2026-10-16T07:00:00+00:00",
-      "fetchedAt": "2026-12-14T01:30:24.903746+00:00"
+      "fetchedAt": "2026-12-16T04:37:24.911803+00:00"
     },
     {
       "id": "booz-allen-pr-booz-allen-hamilton--bah--expected-to-release-quar",
@@ -3170,7 +3222,7 @@
       "description": "Press release / announcement from HEO",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa1Z4bzdBNF9sUlBHOGcwOXRaWkR1QldHVENIRzhMb3pGS0d4cjh1ZDFYYTNGVHFhYzNGeGFKcTVReHdFOTljeFp5VmJtYkt4VERTaUdUZldyMi1JTHdYMUxhM1FUbHAwOGk1S2M1S3NhQlFoeUZvMG9MaUlpczZidHYtWG5aVExqNDBUWXpVM2ZGYlAwbU5qb2NnZUxVUElmdkFNVHRSLUQyVlV5YkJIUEQ0NFpZS0x4TklDLS1Nd3pDZDlOaWtKaDV2SlliOV8wOU4zeWJiOVR1Ti14SGlQMWdQcFZSX3AwWWtR?oc=5",
       "publishedAt": "2026-10-15T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:39.323421+00:00"
+      "fetchedAt": "2026-12-16T04:40:02.393661+00:00"
     },
     {
       "id": "blacksky-rss-blacksky-extends-heo-space-domain-awareness-agreem",
@@ -3196,7 +3248,7 @@
       "description": "BlackSky Extends HEO Space Domain Awareness Agreement with New Seven-Figure Non-Earth Imaging Contract Featuring Gen-3&nbsp;&nbsp;Business Wire",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOT05yYS04OGRXdlBMaGlWZE9NYWwxeTJzSG15VURmUDRNRzNSc29LYUIyYk81MlZ4UUFuc3FqVmRXc1NIRkRFeFFDMUtjeHg2dGNDWElESmMwbHlEUEJBTTYyblEzMjRPTk9ieGJFWk85Q1RUbVNKY21uM1BucU5JMW1DMmxTSno1eVhfNGgzQXc5Z1RwREh1TU1LRVRCTnY1MFJROE1tNmdZVk93bGhGLWZDMWRTVHY1ZDMxbkI5dlJXeGtkQ2lvTUVVRWRRR3pmbFhEbmtTN3lFamlVYjNGNUt4S3JwUzBKRmtnUk5FTjRPb3NscXhOV09BYUVadDhEVVpTQzBB?oc=5",
       "publishedAt": "2026-10-15T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:38.111775+00:00"
+      "fetchedAt": "2026-12-16T04:40:01.098875+00:00"
     },
     {
       "id": "recorded-future-threat-intelligence-market-to-reach-usd-24-108-25",
@@ -3339,7 +3391,7 @@
       "description": "TAG-193\u2019s Regional Espionage Operations&nbsp;&nbsp;Recorded Future",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtVVhBQ2g2eDhwaU5ZRnBxTVVKZ1BSN0ZQUHJYRVlRM09jbHc3ZmJxTmxlTFFWUjd4c01Ma0ItOGhiekhVTWwtSGFiX05vRWlJUlhDcTNpcjh6V2NKVkZiaWJhcDZMd2FLbkFzQ3FHUl9lYUhnVHZ3aWNHTmE?oc=5",
       "publishedAt": "2026-10-14T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:26.973328+00:00"
+      "fetchedAt": "2026-12-16T04:37:30.900808+00:00"
     },
     {
       "id": "bigbear-ai-rss-how-contract-wins-will-impact-bigbear-ai-stock--bb",
@@ -3352,7 +3404,7 @@
       "description": "How Contract Wins Will Impact BigBear.ai Stock (BBAI) Investors&nbsp;&nbsp;Webull",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3b0dic1BBYW1RZDFlZHhpRVB5RHcwWlhuaExzWUhoOVV6SENjMkVVRUkzMC0zWG1HYU01aGphTUxwakJpbk94VkkzY3NBZjE5V3EwcUx6X0k?oc=5",
       "publishedAt": "2026-10-14T07:00:00+00:00",
-      "fetchedAt": "2026-12-14T01:30:59.495239+00:00"
+      "fetchedAt": "2026-12-16T04:37:43.918120+00:00"
     },
     {
       "id": "bigbear-ai-pr-stock-market-today--oct--13--bigbear-ai-shares-gai",
@@ -3404,7 +3456,7 @@
       "description": "BigBear.ai Secures More Than $225 million in Contract Awards Across Homeland Security, Defense, Intelligence and Federal Civilian Agencies&nbsp;&nbsp;Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUtDaW9fR0VsQjlxWk91eVJCZHNKbmVjNGJqcHlHdWZiYzk0V1pYM3k1MmZUVy1FSUwybmNwUG02QXd5cUtNbHRkNl9waUxfZFoxekV3OWc1SEwwWjRySmx5clFydGE3Y0JUeEpxZnVXVFdEQUNnUk91TjhRaVVuRjR4dTQ4RjFLSkw4NkVpZ1IzVXB6SVE?oc=5",
       "publishedAt": "2026-10-13T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:39.372524+00:00"
+      "fetchedAt": "2026-12-16T04:37:43.918046+00:00"
     },
     {
       "id": "satellogic-pr-satellogic-and-heo-release-images-of-merlin-01-in",
@@ -3599,7 +3651,7 @@
       "description": "DOD Considers Turning Advana Into Program of Record&nbsp;&nbsp;ExecutiveGov",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Hd056N1ZJV0kxcmhLbzNZamNyWFZ2OTJIX3JMd1NmUmZxNXNLaWY1Njg5WVNaa2txcGZzTGNQSW0wNFQ0aVFwa1ExUGpidDYwTW9vcGQ0MFpuMFFzRnpuWVhrUDhFbEV6aDBoVTZEUjZrVVpY?oc=5",
       "publishedAt": "2026-10-09T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:19.225462+00:00"
+      "fetchedAt": "2026-12-16T04:38:24.465970+00:00"
     },
     {
       "id": "recorded-future-rss-japan-adopts-proactive-cyber-defense-strategy---re",
@@ -3911,7 +3963,7 @@
       "description": "Victor Minella, Former Senior Department of the Navy Official, Joins Babel Street Advisory Board&nbsp;&nbsp;Business Wire",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaHhVZTlKNUczOWpPNFJ6RGZMaXhkOV91RFhyMFR2OWJENkFNOVd0ckRuTTVvY0FWRnZyWVV6Y2lmR3hhZk42amVOeVJmWXdic2dpMHNVdE9KelhaczQwQlZhXzRFaDRYNDM2N3d4NjgyTE45eUZXWEM4M1dRbjctbk1SVTFjRTUwM2JJSmxnWk9VUW9aUWZ3MndIUmRENGZtWUV0RGFLSndMb3Z0cHdYbmN5anhIUE4ySHJsMm9XT3FHS3ZISGVQSU00M1ZFUTQxUDdJT2wyNXFEUno2WGY4NTdRaXpPdw?oc=5",
       "publishedAt": "2026-10-01T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:24.467213+00:00"
+      "fetchedAt": "2026-12-16T04:37:28.071423+00:00"
     },
     {
       "id": "babel-street-rss-babel-street-adds-former-navy-official-victor-mine",
@@ -3924,7 +3976,7 @@
       "description": "Babel Street Adds Former Navy Official Victor Minella to Advisory Board&nbsp;&nbsp;citybiz",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlFwUFBZQW1NbEM1b3ZwRVc5dlNUa29LbjNnTlRKek5VM29acVpRS3hHQWNfOEd3Xy0taXROb2RPckFoMW1pcXpiU29KeEswUnM5dWJMNjhRNG12RklsUVlxR3FCM0NZdTJ3Qkh6eEJMaXMyMzNkclZyNHBkQ1U1a2UyRnBFTkQyM29TaW1naFMwZWRRamYyMlY2Tml6cW1YcjJyX1pyNi1mRWNybFRv?oc=5",
       "publishedAt": "2026-10-01T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:24.467147+00:00"
+      "fetchedAt": "2026-12-16T04:37:28.071348+00:00"
     },
     {
       "id": "iceye-pr-iceye-and-nokia-partner-to-launch-secure-and-sover",
@@ -3937,7 +3989,7 @@
       "description": "Press release / announcement from ICEYE",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX09Qek53WkZUenZqSVZWY0plNlRVdUEzSW5QMVV1ZDB0RzZTckJBbW11cXZXNm9zX2R2blFLcWZpNkRIalhQbkJTWmVEYUowMU1kdVBaN0JCTHNPaTdkNzZPbXVFVGhZTlBZeXlMeEI3WVpnMTVieUZZYjF1UVNqVGlEcC1iSy11V24ycnVvaHU5UHFqMWpVUDZyT1JzSFBMVEd4X2NMMzQ1ZG41Ynl3VTloRV9mcDd3Qi1LRjVwOEh4UUtUYmRYZWs3YWF1X1lQZjRfVEo0VHk3bjIwbE9sR25YWQ?oc=5",
       "publishedAt": "2026-10-01T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:34.460249+00:00"
+      "fetchedAt": "2026-12-16T04:39:42.138083+00:00"
     },
     {
       "id": "caci-rss-caci-government-contracts--top-awards---company-ov",
@@ -4015,7 +4067,7 @@
       "description": "Public Sector Agency Collects Intelligence 95% Faster Using Recorded Future&nbsp;&nbsp;Recorded Future",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pbk5iS1NLUUZiNVdaLXZwc2NwenBsOUhpZDVjM2xBNE9yY2Rad3pXNU1qbUszR1JCZ2pwaFBmQWY2SGpkbVVOeG56RmhXdm1RYTB1bC1TZVJORmlxODBwV0ZCUHp2TnhMNXh2aXFNYw?oc=5",
       "publishedAt": "2026-09-30T20:37:41+00:00",
-      "fetchedAt": "2026-12-15T07:14:26.973366+00:00"
+      "fetchedAt": "2026-12-16T04:37:30.900823+00:00"
     },
     {
       "id": "seerist-rss-seerist-integrates-janes-military-intelligence---e",
@@ -4054,7 +4106,7 @@
       "description": "Seerist Adds Janes Military Data to Risk Intelligence Offering&nbsp;&nbsp;ExecutiveBiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR01WVjZRUHF3T0UxVXR4WDNjQ1F2RzE1MHRLc2pUUC1ZLU1rZS1RWjI5ZHhIYXBhOGZZSTN6cXMxRkJSUWFXeHZ4NERWOVdaVjRtaTVQazJ2SlJ3WkwzVE9MQmp6OVFoay16blBYTWs1S2dBaXBLU290YS0tU1pHQWN3?oc=5",
       "publishedAt": "2026-09-30T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:21.739554+00:00"
+      "fetchedAt": "2026-12-16T04:38:27.187948+00:00"
     },
     {
       "id": "cognyte-rss-cognyte-renews--20--million-annual-agreement-with",
@@ -4106,7 +4158,7 @@
       "description": "Seerist and Janes Bring Real-Time Global Risk Signals and Validated Military Intelligence into One Workflow&nbsp;&nbsp;Janes Defence Intelligence",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUzVONVJmNGx5anV4MDY0X0hfNzZReERhdFZlN0lKRFU2SWNDMGRUdDIxTHdYUXA1RjZYaDZOTFNWSThzWlhmaU5zTFN0NG5QczZIQWJhVmNZcUI1eVZMc2g0ZU5HaV9rWUN4NWxvbDdfNUNST3NRTlRzOGp1VlJ2VG16QWoyYWRnVUdWRFF4bHFTTmdoYmNLV0lKMFE4MUxwa0FfV3h6UG1zdDl4ZU9vQnk0WXJBalI5a3BtRUNKT2xLMGthMUE5UzdqQV9wVFZhVmoyZnBBb3dGQnBtZlg3Yk1vcV9FMHBE?oc=5",
       "publishedAt": "2026-09-29T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:15:21.739510+00:00"
+      "fetchedAt": "2026-12-16T04:38:27.187900+00:00"
     },
     {
       "id": "l3harris-pr-l3harris-receives-thaad-propulsion-contract-valued",
@@ -4288,7 +4340,7 @@
       "description": "Babel Street Named a Disruptor in Risk Intelligence and Data Management in the Chartis Research RiskTech100 2027 Report&nbsp;&nbsp;Business Wire",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZTZuSnNxa2xvSVQ2cEI3YVBmQldNMGRxeTh0SEZTeHhINjdXeDdscHk0T0NQQTN2alVIM2Yxb2dfYnEwbURfT0dzdmFFQ0p4Y19pSk9BY3dfY3JFNnpIWGpTNmE0clRzYkZoMC1oMEF4QjFKVU1SWXZXdWg5WlcteXdWQzRjeFA1eGlEajNuNmlKN1pXMHBfQTN6WF90eF9sTWUtSkpZSkJzU2RReExPQnJWSUUtUjRnbkVPMXp0M19yZXNRUUhsdWZVVWZiNnVZRVRyb0RhMVdLVkZ4REd3a0Y1VHBCTVJ3Q2NkUjcySi1Xa3dSWDR3VWY4OHFZOVJfbVNIbXR2cw?oc=5",
       "publishedAt": "2026-09-24T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:24.467180+00:00"
+      "fetchedAt": "2026-12-16T04:37:28.071386+00:00"
     },
     {
       "id": "recorded-future-manchester-to-manhattan--why-jewish-safety-is-now",
@@ -4496,7 +4548,7 @@
       "description": "Satellogic: A Mispriced Cost Moat And Sovereign Demand Play&nbsp;&nbsp;Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU1kUjB3M3NTTWRJNUhmNUd1WGhfejJrQVZGR0hlcWlQT1BlNnRaN0o5R0ZHeG5tU2tRRVBfeEs5OGdwZUZyWFIyZFpaQmI4eGI3YkpjV1A5Z3ZqMWVqZnZTeFJ1QVZERXZXZ2EzMWZkZXpnSXZJanhVV0RtVjZ4dlFNN1FzOG8yVEJId01Ybzk5ZUhsN0IyZk44Z3lZUUdn?oc=5",
       "publishedAt": "2026-09-22T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:16:35.632724+00:00"
+      "fetchedAt": "2026-12-16T04:39:58.543532+00:00"
     },
     {
       "id": "heo-rss-heo-raises-us-25-million-to-extend-non-earth-imagi",
@@ -4613,7 +4665,7 @@
       "description": "Ben Van Roo Is Building the Boring Bridges AI Needs&nbsp;&nbsp;yespress.io",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvR3FCNzZzRVdkbE5NU09YVFZPdE0yYjVSY3dERVRLaEVnNl9KNVBwbWFRa3JMTXE3bndORVdDRERzdC1DY3c?oc=5",
       "publishedAt": "2026-09-17T18:56:56+00:00",
-      "fetchedAt": "2026-12-15T07:14:34.679813+00:00"
+      "fetchedAt": "2026-12-16T04:37:38.784331+00:00"
     },
     {
       "id": "recorded-future-china--not-iran--is-trump-s-real-foreign-policy-de",
@@ -4665,7 +4717,7 @@
       "description": "Press release / announcement from Vantor",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44WnlqVi0xcmNKM2FscFBLZlNtUUF3SnRfcDBreVE3ZEVweE9hdGVTQUZPOXR0WW4tbjJyRFJQbHlYOHRGRUFjNjJVb0JUTmp4NmdxcDJxMDM2ei14ZjdPamlYdXZ6ck1aXzEwNG5Za2hwNGREaFZzN2xR?oc=5",
       "publishedAt": "2026-09-17T11:54:18+00:00",
-      "fetchedAt": "2026-12-15T07:17:46.337310+00:00"
+      "fetchedAt": "2026-12-16T04:40:41.098951+00:00"
     },
     {
       "id": "caci-rss-caci-lands-potential--1-5b-contract-for-uscentcom",
@@ -4691,7 +4743,7 @@
       "description": "Recorded Future Named a Leader in External Threat Intelligence by Independent Research Firm&nbsp;&nbsp;Recorded Future",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBWZU5fLU03UGpWcFMybXdqN2ZFRVFUeHdJOVg0eTVfcFhJYmJIWlRfcHdHT1BUTWVhVmg4ZE1hSkkxbXdZd2pibVlyb1U0M3loWTNSVmRiV3Z0YkdDLTNBM19KNXJqZ1dLSDlKb2Q5UkpZZ1VnUUZsaDJxc2YzMTUxbHVrYXBSSXc1cmdFSmNhUUNwdnJxY2tZX1VCTkljaEUxSXlNVVpIMmxhdGtNWA?oc=5",
       "publishedAt": "2026-09-17T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:14:26.973352+00:00"
+      "fetchedAt": "2026-12-16T04:37:30.900779+00:00"
     },
     {
       "id": "vantor-geoint-pr-vantor-selects-endurosat-and-caci-to-build-high-re",
@@ -4704,7 +4756,7 @@
       "description": "Press release / announcement from Vantor",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdlBPREcyNWxzcXY5Y2RCU2tPRE4wZTR4Y1BWaTl0OUltS3pDSjUyZWgzNnJaaDhJQ0Q0VFQtWDhFREJtUkdVSk5NeXZPbkdSS0JkamVpZ1VremF1TGNmYWRZbVpqV05aSTRUYWJ0eW5hS0lPNDNwV2hEc1p5RFc3NTFSVG9FSGNiNUVEZXhiajZJQWhqU1FJcnJxanQyMWVZV1hKTkRYUnp6X0pRckdpbFFzaVI5WExKVko3M0xVdmhIN1R5SUFVWFZBaE9HX2s?oc=5",
       "publishedAt": "2026-09-17T07:00:00+00:00",
-      "fetchedAt": "2026-12-15T07:17:46.337296+00:00"
+      "fetchedAt": "2026-12-16T04:40:41.098939+00:00"
     },
     {
       "id": "l3harris-pr-inside-l3harris-technologies--lhx--s-c-hobs-contra",
@@ -4718,21 +4770,8 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2dWVWZkU1JfMHFOX2hObmNTZnJBaXpaQmRCUHdub0xNSV9UYzlqUEk4SEdJMklQM29SMjRoaUFZVGZLYzVWVlVOeWNFYWFQTWswVzV5WTk1Smp3Vm5jb0N3cHBpQXRqcXEwQmZlWUxmV0Z0b2h6bUJKUUVEbW1CNWozeDdhTXpYSnM0blVHbjBXUmhIUlJxVDBTemFXSnps?oc=5",
       "publishedAt": "2026-09-17T07:00:00+00:00",
       "fetchedAt": "2026-12-06T18:28:20.959545+00:00"
-    },
-    {
-      "id": "palantir-ubs-resets-palantir-stock-price-target-for-the-res",
-      "companyId": "palantir",
-      "companyName": "Palantir Technologies",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "TheStreet",
-      "title": "UBS resets Palantir stock price target for the rest of 2026",
-      "description": "UBS just made a move on Palantir that most of Wall Street isn\u2019t ready for.",
-      "url": "https://www.thestreet.com/investing/stocks/ubs-raises-palantir-stock-price-target-for-rest-of-2026",
-      "publishedAt": "2026-09-16T16:03:00Z",
-      "fetchedAt": "2026-09-19T13:37:56.007172+00:00"
     }
   ],
-  "lastUpdated": "2026-12-15T07:17:49.543835+00:00",
-  "totalArticles": 364
+  "lastUpdated": "2026-12-16T04:41:00.016867+00:00",
+  "totalArticles": 367
 }
