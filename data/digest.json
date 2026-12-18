@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "blacksky-pr-blacksky-s-newest-gen-3-satellite-delivers-first-l",
+      "companyId": "blacksky",
+      "companyName": "BlackSky Technology",
+      "category": "satellite",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "BlackSky\u2019s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch - BlackSky",
+      "description": "Press release / announcement from BlackSky Technology",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWxqeHZrSU5kd3RvWDYtYkhGOHlRTzlGSjdWRHJRNUJpeEhFWVFyTGQ2UlhlcDZidFdycnJ6QnNfNmxtMEhjS3hMUlRQcmtEOU5oQS1qMUt1VHgxbGR6dXNSejJ6eVdVUlM0Ti1hWTJHYUhQMFJEZHpvNEpiUWxIRmxmMm1CV1oySlNuMWQ4NWlLWElrTTViU2VKZ3UybV8yS21vckVnRGhuOVZia1pKQjZZYi00Sk82bURVOThfRllWUQ?oc=5",
+      "publishedAt": "2026-12-17T17:57:51+00:00",
+      "fetchedAt": "2026-12-18T16:02:35.860504+00:00"
+    },
+    {
+      "id": "satellogic-rss-pl-s-latest-defense-deal-brings-cash-flow-and-back",
+      "companyId": "satellogic",
+      "companyName": "Satellogic",
+      "category": "satellite",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "PL's Latest Defense Deal Brings Cash Flow and Backlog Into Focus - TradingView",
+      "description": "PL's Latest Defense Deal Brings Cash Flow and Backlog Into Focus&nbsp;&nbsp;TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXdLZm1tZmNDNmZkd2N3Vk5HdFNMSVlvUHNjT01fc3pZZTJKMVktUENrOGoycHBaaXJCeTVFNFhyMEUxTnF4SlRtN05qUi1iaFduMEVvNDFzajhkMEdzZDhzODlEdTJUTkJjT3c2VjVONkthUVliMXNUZUI3QTdua2J4bXZuMlpTV3k3V3FwaDJnX3YyNVhnTHNjX1htYko3c2FWNi1PZV9lbkt5bV9KMUJfc1pOVG90VjFSMw?oc=5",
+      "publishedAt": "2026-12-17T15:11:00+00:00",
+      "fetchedAt": "2026-12-18T16:02:45.071117+00:00"
+    },
+    {
+      "id": "palantir-signal-s-meredith-whittaker-warns-ai-could-end-pri",
+      "companyId": "palantir",
+      "companyName": "Palantir Technologies",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "The Verge",
+      "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+      "description": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And unt\u2026",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "publishedAt": "2026-12-17T14:41:23Z",
+      "fetchedAt": "2026-12-18T16:00:42.877090+00:00"
+    },
+    {
       "id": "planet-labs-pr-planet-labs-pbc--pl--wins-7-figure-u-s--navy-contr",
       "companyId": "planet-labs",
       "companyName": "Planet Labs",
@@ -11,62 +50,10 @@
       "description": "Press release / announcement from Planet Labs",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG1Fd1RDTUQ5cnA4MWF0RThLaEI2NW5ScjdyOHJpR0lmUmV2X09jbHFYbC1EekVVeVZ4eXdjeEM3a3k4VFBJaGt3V2ZwMjJxLWlLaGNXdk9JUUYyVS0tNmZrMmIxUkdGZmFWdTRMSFJGRjJUa3dQTkw5RmpXcS1xemVWQTVIWjBuLW00dWh2aFVVX0ZvcldkbFB5Z1hFUlZtNnhxMGdqU0h3TElvSml4SkVn?oc=5",
       "publishedAt": "2026-12-17T14:03:00+00:00",
-      "fetchedAt": "2026-12-17T16:12:44.272517+00:00"
-    },
-    {
-      "id": "blacksky-pr-blacksky-s-newest-gen-3-satellite-delivers-first-l",
-      "companyId": "blacksky",
-      "companyName": "BlackSky Technology",
-      "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "BlackSky\u2019s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch - Quantisnow",
-      "description": "Press release / announcement from BlackSky Technology",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUN6ZjRnWUY2Z0dIeFYyazVCS190ZklTZG0yTE42Q2NzUEQzSV8taHhhVlFsb1lOalFwZGhfUk1vd08yV0hGRC05aGw4clIxOEZuYy15OGtmMWlwc25NLVYzNWNUNTk0U2VqTmdLUmQ4YThEdjkxRHZhRGpwdjFwWUNRRUFPUUFPeHZ1U2YtUUFTU3ZneXJhZTNvNnIwQXJ3WWNzNnlTOXRWTWlvWWRvYkRpQVpoekU?oc=5",
-      "publishedAt": "2026-12-17T13:54:44+00:00",
-      "fetchedAt": "2026-12-17T16:12:46.873376+00:00"
-    },
-    {
-      "id": "spire-global-pr-spire-global-closes-2026-with-multi-year-contract",
-      "companyId": "spire-global",
-      "companyName": "Spire Global",
-      "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Spire Global Closes 2026 With Multi-Year Contract Wins and Expanded Satellite Manufacturing - Quantisnow",
-      "description": "Press release / announcement from Spire Global",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb1JwUG51dmtHWTRZaTBoN2t3UEZBXzZkdWhLQzJnVHhtNnJnSTdGU1FLdVYyblVicG11ek5uNVI3aXJWYkc1NUtoZkN3VzRoSG1PVENtUVVJNlRTODVrZ1MzSWI0Zk40M0Y3VUNIRTVKckE2Y1RHRFozX3dwelBJRXBOUmFXdlJpeHBGY1plTEVMb2s3bGNzUVpQSlA3M3B3VUt1N242NjVGTko4XzFV?oc=5",
-      "publishedAt": "2026-12-17T11:55:19+00:00",
-      "fetchedAt": "2026-12-17T16:13:07.957601+00:00"
-    },
-    {
-      "id": "vantor-geoint-pr-vantor-and-satim-partner-to-expand-space-based-mon",
-      "companyId": "vantor-geoint",
-      "companyName": "Vantor",
-      "category": "geoint",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Vantor and SATIM Partner to Expand Space-based Monitoring at Night and Through Clouds - AFP.com",
-      "description": "Press release / announcement from Vantor",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdTBSZ1lKOVd4MWV1LWEwOFFRN2hNcG8yNWVKNXM1UWFfU1VIYkpmcC0taDFJREU0blJjVTJqS0tzamhSRUEwMXZZb29ZMTdGNEZ3bE1CTXpUckR3WTMwaldzbGZHQnlmQVNGQUNOWlItRW53eFh3QldVVkVfYU52RXB6LW9SbGVPbklLWUxUUjlNZGdaRDZVMXRlckp6NGcwamlnU2FHNFdnYnh5MmRMM05NT2JUOHF1WmxV?oc=5",
-      "publishedAt": "2026-12-17T11:00:00+00:00",
-      "fetchedAt": "2026-12-17T16:13:23.443716+00:00"
-    },
-    {
-      "id": "leidos-pr-leidos-wins--95m-alps-mobile-contract-from-us-army",
-      "companyId": "leidos",
-      "companyName": "Leidos",
-      "category": "osint",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Leidos wins $95M ALPS Mobile contract from US Army - Envanter Medya",
-      "description": "Press release / announcement from Leidos",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xREkxaUpQY3NzWTN3cGpiUGt0enNPdUYwNy03QVFMUVhmY2RIRFUxaW05MUdSZHJlcXh2Nk5qSTNGZVBVUlhTS19lMndoWWktYXpKNHZWbDQ4dEpjMWU3Vm1qc3FhZnJTSk1WXw?oc=5",
-      "publishedAt": "2026-12-17T08:35:03+00:00",
-      "fetchedAt": "2026-12-17T16:12:21.391352+00:00"
+      "fetchedAt": "2026-12-18T16:02:33.258401+00:00"
     }
   ],
-  "generatedAt": "2026-12-17T16:13:27.071148+00:00",
+  "generatedAt": "2026-12-18T16:03:59.793345+00:00",
   "periodHours": 28,
-  "count": 5
+  "count": 4
 }
