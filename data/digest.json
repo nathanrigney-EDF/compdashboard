@@ -1,59 +1,33 @@
 {
   "articles": [
     {
-      "id": "blacksky-pr-blacksky-s-newest-gen-3-satellite-delivers-first-l",
-      "companyId": "blacksky",
-      "companyName": "BlackSky Technology",
-      "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "BlackSky\u2019s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch - BlackSky",
-      "description": "Press release / announcement from BlackSky Technology",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWxqeHZrSU5kd3RvWDYtYkhGOHlRTzlGSjdWRHJRNUJpeEhFWVFyTGQ2UlhlcDZidFdycnJ6QnNfNmxtMEhjS3hMUlRQcmtEOU5oQS1qMUt1VHgxbGR6dXNSejJ6eVdVUlM0Ti1hWTJHYUhQMFJEZHpvNEpiUWxIRmxmMm1CV1oySlNuMWQ4NWlLWElrTTViU2VKZ3UybV8yS21vckVnRGhuOVZia1pKQjZZYi00Sk82bURVOThfRllWUQ?oc=5",
-      "publishedAt": "2026-12-17T17:57:51+00:00",
-      "fetchedAt": "2026-12-18T16:02:35.860504+00:00"
-    },
-    {
-      "id": "satellogic-rss-pl-s-latest-defense-deal-brings-cash-flow-and-back",
-      "companyId": "satellogic",
-      "companyName": "Satellogic",
-      "category": "satellite",
-      "source": "news",
-      "sourceName": "Google News",
-      "title": "PL's Latest Defense Deal Brings Cash Flow and Backlog Into Focus - TradingView",
-      "description": "PL's Latest Defense Deal Brings Cash Flow and Backlog Into Focus&nbsp;&nbsp;TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXdLZm1tZmNDNmZkd2N3Vk5HdFNMSVlvUHNjT01fc3pZZTJKMVktUENrOGoycHBaaXJCeTVFNFhyMEUxTnF4SlRtN05qUi1iaFduMEVvNDFzajhkMEdzZDhzODlEdTJUTkJjT3c2VjVONkthUVliMXNUZUI3QTdua2J4bXZuMlpTV3k3V3FwaDJnX3YyNVhnTHNjX1htYko3c2FWNi1PZV9lbkt5bV9KMUJfc1pOVG90VjFSMw?oc=5",
-      "publishedAt": "2026-12-17T15:11:00+00:00",
-      "fetchedAt": "2026-12-18T16:02:45.071117+00:00"
-    },
-    {
-      "id": "palantir-signal-s-meredith-whittaker-warns-ai-could-end-pri",
-      "companyId": "palantir",
-      "companyName": "Palantir Technologies",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "The Verge",
-      "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
-      "description": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And unt\u2026",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "publishedAt": "2026-12-17T14:41:23Z",
-      "fetchedAt": "2026-12-18T16:00:42.877090+00:00"
-    },
-    {
-      "id": "planet-labs-pr-planet-labs-pbc--pl--wins-7-figure-u-s--navy-contr",
+      "id": "planet-labs-pr-planet-labs-pbc--pl--ships-15-satellites-ahead-of",
       "companyId": "planet-labs",
       "companyName": "Planet Labs",
       "category": "satellite",
       "source": "press_release",
       "sourceName": "Press Release",
-      "title": "Planet Labs PBC (PL) Wins 7-Figure U.S. Navy Contract - TradingView",
+      "title": "Planet Labs PBC (PL) Ships 15 Satellites Ahead of Transporter-19 Launch - TradingView",
       "description": "Press release / announcement from Planet Labs",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG1Fd1RDTUQ5cnA4MWF0RThLaEI2NW5ScjdyOHJpR0lmUmV2X09jbHFYbC1EekVVeVZ4eXdjeEM3a3k4VFBJaGt3V2ZwMjJxLWlLaGNXdk9JUUYyVS0tNmZrMmIxUkdGZmFWdTRMSFJGRjJUa3dQTkw5RmpXcS1xemVWQTVIWjBuLW00dWh2aFVVX0ZvcldkbFB5Z1hFUlZtNnhxMGdqU0h3TElvSml4SkVn?oc=5",
-      "publishedAt": "2026-12-17T14:03:00+00:00",
-      "fetchedAt": "2026-12-18T16:02:33.258401+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONTJCU1RQeWp1b2piNWwxSjZWSm1jMXNMaHZXTjE3dk1ZWC1QOHRob3FrTUZDQnUxcXc0TnViZkJnMWZLWXVKZDJkLTJybDdoZjVfS3dWbV9yOVZQMmJyUU8wRlp1R1dhS0lXM2J5LUFfam81Q2FaYmN2MWVhbVVQRzlrS1RPa2F3SDVRaHY3bDdRZ1QzN051V0tZdTloSXdQYlpIN0NmN0EyVVp0cExBLXY5RVFvRWZsbVB5TnpFZHZKcE41cUtJekR3WQ?oc=5",
+      "publishedAt": "2026-12-18T21:03:00+00:00",
+      "fetchedAt": "2026-12-19T15:19:24.172491+00:00"
+    },
+    {
+      "id": "recorded-future-this-week-in-security--mediatek-wi-fi--dirty-wrap",
+      "companyId": "recorded-future",
+      "companyName": "Recorded Future",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Hackaday",
+      "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+      "description": "If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there\u2019s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] \u2026read more",
+      "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+      "publishedAt": "2026-12-18T15:00:11Z",
+      "fetchedAt": "2026-12-19T15:18:23.019972+00:00"
     }
   ],
-  "generatedAt": "2026-12-18T16:03:59.793345+00:00",
+  "generatedAt": "2026-12-19T15:21:23.560862+00:00",
   "periodHours": 28,
-  "count": 4
+  "count": 2
 }
