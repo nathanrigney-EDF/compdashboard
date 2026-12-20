@@ -1,33 +1,20 @@
 {
   "articles": [
     {
-      "id": "planet-labs-pr-planet-labs-pbc--pl--ships-15-satellites-ahead-of",
-      "companyId": "planet-labs",
-      "companyName": "Planet Labs",
+      "id": "umbra-rss-the-ai-revolution-sparks-a-new-wave-of-satellite-h",
+      "companyId": "umbra",
+      "companyName": "Umbra",
       "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Planet Labs PBC (PL) Ships 15 Satellites Ahead of Transporter-19 Launch - TradingView",
-      "description": "Press release / announcement from Planet Labs",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONTJCU1RQeWp1b2piNWwxSjZWSm1jMXNMaHZXTjE3dk1ZWC1QOHRob3FrTUZDQnUxcXc0TnViZkJnMWZLWXVKZDJkLTJybDdoZjVfS3dWbV9yOVZQMmJyUU8wRlp1R1dhS0lXM2J5LUFfam81Q2FaYmN2MWVhbVVQRzlrS1RPa2F3SDVRaHY3bDdRZ1QzN051V0tZdTloSXdQYlpIN0NmN0EyVVp0cExBLXY5RVFvRWZsbVB5TnpFZHZKcE41cUtJekR3WQ?oc=5",
-      "publishedAt": "2026-12-18T21:03:00+00:00",
-      "fetchedAt": "2026-12-19T15:19:24.172491+00:00"
-    },
-    {
-      "id": "recorded-future-this-week-in-security--mediatek-wi-fi--dirty-wrap",
-      "companyId": "recorded-future",
-      "companyName": "Recorded Future",
-      "category": "osint",
       "source": "news",
-      "sourceName": "Hackaday",
-      "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
-      "description": "If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there\u2019s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] \u2026read more",
-      "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
-      "publishedAt": "2026-12-18T15:00:11Z",
-      "fetchedAt": "2026-12-19T15:18:23.019972+00:00"
+      "sourceName": "Google News",
+      "title": "The AI Revolution Sparks a New Wave of Satellite Hardware Investment \u2013 and an Opportunity for Israel - \u05e1\u05d5\u05db\u05e0\u05d5\u05ea \u05d4\u05d7\u05dc\u05dc \u05d4\u05d9\u05e9\u05e8\u05d0\u05dc\u05d9\u05ea",
+      "description": "The AI Revolution Sparks a New Wave of Satellite Hardware Investment \u2013 and an Opportunity for Israel&nbsp;&nbsp;\u05e1\u05d5\u05db\u05e0\u05d5\u05ea \u05d4\u05d7\u05dc\u05dc \u05d4\u05d9\u05e9\u05e8\u05d0\u05dc\u05d9\u05ea",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMS3VYR0NvYURlX2pEZlFWNXNwNlJjTm4tdVZZTXF1aGlPNUR2ektqY1JFOXQ3eUhaR1NxUXdwSUJSNVRfR1dmc0NZb0tHNUEwdzM2Q3ItdzY?oc=5",
+      "publishedAt": "2026-12-20T11:23:08+00:00",
+      "fetchedAt": "2026-12-20T15:31:51.782032+00:00"
     }
   ],
-  "generatedAt": "2026-12-19T15:21:23.560862+00:00",
+  "generatedAt": "2026-12-20T15:33:25.116349+00:00",
   "periodHours": 28,
-  "count": 2
+  "count": 1
 }
