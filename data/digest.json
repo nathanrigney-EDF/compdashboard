@@ -1,20 +1,33 @@
 {
   "articles": [
     {
-      "id": "umbra-rss-the-ai-revolution-sparks-a-new-wave-of-satellite-h",
-      "companyId": "umbra",
-      "companyName": "Umbra",
+      "id": "heo-pr-heo-kyung-hwan-announces-marriage-and-premarital-p",
+      "companyId": "heo",
+      "companyName": "HEO",
       "category": "satellite",
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "Heo Kyung-hwan Announces Marriage and Premarital Pregnancy: Will He Share His Thoughts on Hangout with Yoo? First Recording Since the Announcement Set for the 24th - \uc2a4\ud3ec\uce20\uc870\uc120",
+      "description": "Press release / announcement from HEO",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEZlc1U4ZHEtZ3A0WFJhZ2w5MmJIWmlnODRkOGI4R3pTbktLaGVqWkhQMDNoSlhoblVmLWp6WWY2cG11Wk1zMUNnRkxIN2E5ZkpBMEVoVkc4SHNkWnJ5R0N5RGswUm9JMHhKUVpqRUx4TU4yNzcwMmhySnp5OHZ3bm1ETQ?oc=5",
+      "publishedAt": "2026-12-21T10:24:42+00:00",
+      "fetchedAt": "2026-12-21T19:40:11.593616+00:00"
+    },
+    {
+      "id": "recorded-future-rsa-encryption-armageddon--nobody-broke-the-lock",
+      "companyId": "recorded-future",
+      "companyName": "Recorded Future",
+      "category": "osint",
       "source": "news",
-      "sourceName": "Google News",
-      "title": "The AI Revolution Sparks a New Wave of Satellite Hardware Investment \u2013 and an Opportunity for Israel - \u05e1\u05d5\u05db\u05e0\u05d5\u05ea \u05d4\u05d7\u05dc\u05dc \u05d4\u05d9\u05e9\u05e8\u05d0\u05dc\u05d9\u05ea",
-      "description": "The AI Revolution Sparks a New Wave of Satellite Hardware Investment \u2013 and an Opportunity for Israel&nbsp;&nbsp;\u05e1\u05d5\u05db\u05e0\u05d5\u05ea \u05d4\u05d7\u05dc\u05dc \u05d4\u05d9\u05e9\u05e8\u05d0\u05dc\u05d9\u05ea",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMS3VYR0NvYURlX2pEZlFWNXNwNlJjTm4tdVZZTXF1aGlPNUR2ektqY1JFOXQ3eUhaR1NxUXdwSUJSNVRfR1dmc0NZb0tHNUEwdzM2Q3ItdzY?oc=5",
-      "publishedAt": "2026-12-20T11:23:08+00:00",
-      "fetchedAt": "2026-12-20T15:31:51.782032+00:00"
+      "sourceName": "SiliconANGLE News",
+      "title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
+      "description": "A rumor said artificial intelligence cracked RSA encryption. It didn\u2019t. What took the dent was the replacement, and the dent was reported to one government first. Meanwhile, every lock on the internet gets changed this decade, and most buyers are asking the l\u2026",
+      "url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
+      "publishedAt": "2026-12-20T17:51:38Z",
+      "fetchedAt": "2026-12-21T19:38:15.623139+00:00"
     }
   ],
-  "generatedAt": "2026-12-20T15:33:25.116349+00:00",
+  "generatedAt": "2026-12-21T19:41:06.704216+00:00",
   "periodHours": 28,
-  "count": 1
+  "count": 2
 }
