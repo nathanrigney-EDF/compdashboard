@@ -1,33 +1,33 @@
 {
   "articles": [
     {
-      "id": "heo-pr-heo-kyung-hwan-announces-marriage-and-premarital-p",
-      "companyId": "heo",
-      "companyName": "HEO",
+      "id": "satellogic-rss-zacks-industry-outlook-highlights-planet-labs--tel",
+      "companyId": "satellogic",
+      "companyName": "Satellogic",
       "category": "satellite",
-      "source": "press_release",
-      "sourceName": "Press Release",
-      "title": "Heo Kyung-hwan Announces Marriage and Premarital Pregnancy: Will He Share His Thoughts on Hangout with Yoo? First Recording Since the Announcement Set for the 24th - \uc2a4\ud3ec\uce20\uc870\uc120",
-      "description": "Press release / announcement from HEO",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEZlc1U4ZHEtZ3A0WFJhZ2w5MmJIWmlnODRkOGI4R3pTbktLaGVqWkhQMDNoSlhoblVmLWp6WWY2cG11Wk1zMUNnRkxIN2E5ZkpBMEVoVkc4SHNkWnJ5R0N5RGswUm9JMHhKUVpqRUx4TU4yNzcwMmhySnp5OHZ3bm1ETQ?oc=5",
-      "publishedAt": "2026-12-21T10:24:42+00:00",
-      "fetchedAt": "2026-12-21T19:40:11.593616+00:00"
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic - Nasdaq",
+      "description": "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic&nbsp;&nbsp;Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcG82STNoS3B6c0hXWVR1N3pRSUZRNU1HZklWRWhKUWQwM0ZTc0xTOGI0TXRTSjdJYmpuZktsakY0RV8zMGs1VUdaOXNpaElhMW8xS3VDTllWaHROTm5RMlFYNUVkUG00SXBGek9kRzEtSHlOR011dTdBb1RzRzRnYjU2QzEzMHVTcHoySVc2WWdfczN4eW9iYXpxM1N1ZzRlQ1E?oc=5",
+      "publishedAt": "2026-12-22T06:32:00+00:00",
+      "fetchedAt": "2026-12-22T17:21:57.263818+00:00"
     },
     {
-      "id": "recorded-future-rsa-encryption-armageddon--nobody-broke-the-lock",
-      "companyId": "recorded-future",
-      "companyName": "Recorded Future",
+      "id": "palantir-pr-marquis-who-s-who-recognizes-sasha-spivak--the-arc",
+      "companyId": "palantir",
+      "companyName": "Palantir Technologies",
       "category": "osint",
-      "source": "news",
-      "sourceName": "SiliconANGLE News",
-      "title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
-      "description": "A rumor said artificial intelligence cracked RSA encryption. It didn\u2019t. What took the dent was the replacement, and the dent was reported to one government first. Meanwhile, every lock on the internet gets changed this decade, and most buyers are asking the l\u2026",
-      "url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
-      "publishedAt": "2026-12-20T17:51:38Z",
-      "fetchedAt": "2026-12-21T19:38:15.623139+00:00"
+      "source": "press_release",
+      "sourceName": "Press Release",
+      "title": "Marquis Who's Who Recognizes Sasha Spivak, the Architect Behind Palantir's Unconventional Go-to-Market and Communications Strategy - 24-7PressRelease.com",
+      "description": "Press release / announcement from Palantir Technologies",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQURlWS1FWUJSSEtrNE5qNmxvUHF0cmtnc0F2VHRfamM4Zks5dGdzQjZzbnJYTlpKLWY5UXIxUWo1QUs1bGMwclRwUjV3cXRJM1hJN0pSZ0tfZXQtcWlGZ0NRX2UzRWp3dm14UkxXNXpqdEdQUDF1TmRLSHhkRlhGLThrNDFnSHZZVTdyb3V5eDliNDJldU53MENXdDJfc0VNa1BNVXJQRjJwR3V0MlJrMmFTTXg5eFExV2p1dXRMWVctUm80RHJaeEpONTJIYXBkczh1alBWNHE3UWo4Si1iaS0yc1pzTGxRemJOSlVLWi04YnQ4OWV2S1F5aUlWX1dlTFMwWGhqUXM5QnJrd1E?oc=5",
+      "publishedAt": "2026-12-21T20:38:16+00:00",
+      "fetchedAt": "2026-12-22T17:20:56.329851+00:00"
     }
   ],
-  "generatedAt": "2026-12-21T19:41:06.704216+00:00",
+  "generatedAt": "2026-12-22T17:22:28.071681+00:00",
   "periodHours": 28,
   "count": 2
 }
