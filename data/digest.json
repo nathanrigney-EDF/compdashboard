@@ -1,20 +1,6 @@
 {
-  "articles": [
-    {
-      "id": "recorded-future-what-the-australian-elections-in-the-victoria-tell",
-      "companyId": "recorded-future",
-      "companyName": "Recorded Future",
-      "category": "osint",
-      "source": "news",
-      "sourceName": "Fair Observer",
-      "title": "What the Australian Elections in the Victoria Tell Us about the Precariousness of Liberal Democracies",
-      "description": "Following a series of electoral successes of left-wing political parties in Brazil and at the US midterms, as well as the ousting of authoritarian right-wing governments in Hungary and Serbia, we have witnessed decisive election victories for conservative par\u2026",
-      "url": "https://www.fairobserver.com/region/asia_pacific/what-the-australian-elections-in-the-victoria-tell-us-about-the-precariousness-of-liberal-democracies/",
-      "publishedAt": "2026-12-25T13:19:38Z",
-      "fetchedAt": "2026-12-26T15:58:42.590409+00:00"
-    }
-  ],
-  "generatedAt": "2026-12-26T16:01:17.942737+00:00",
+  "articles": [],
+  "generatedAt": "2026-12-27T16:47:59.861889+00:00",
   "periodHours": 28,
-  "count": 1
+  "count": 0
 }
