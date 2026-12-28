@@ -1,6 +1,20 @@
 {
-  "articles": [],
-  "generatedAt": "2026-12-27T16:47:59.861889+00:00",
+  "articles": [
+    {
+      "id": "bigbear-ai-rss-bbai-secures-25--new-contracts--is-federal-ai-dema",
+      "companyId": "bigbear-ai",
+      "companyName": "BigBear.ai",
+      "category": "osint",
+      "source": "news",
+      "sourceName": "Google News",
+      "title": "BBAI Secures 25+ New Contracts: Is Federal AI Demand Accelerating? - TradingView",
+      "description": "BBAI Secures 25+ New Contracts: Is Federal AI Demand Accelerating?&nbsp;&nbsp;TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlBWZlljZVZvYnZITVVrUTF1Y0pvRml3V3FKTDhkODdYTUdPWk04ZUVySzdLOWdFTWhXY3BQdm92SjF3TGl2dTlpZVI3d1dxTVR5aHB0SUIyb0dYa0RJYXl3RjA1d3Zha0Q5WWlJb0tBVllkcTdFNTdZNmJOWHF5ZkRPcDFMNUpvLUloZmFWYnZuU1JpelJDU3lvdVVqN0R4OEtWX3p6OEFJb0xNdS01bXJVRUtRN0RoWWlv?oc=5",
+      "publishedAt": "2026-12-28T16:40:00+00:00",
+      "fetchedAt": "2026-12-28T20:32:15.214169+00:00"
+    }
+  ],
+  "generatedAt": "2026-12-28T20:34:26.842040+00:00",
   "periodHours": 28,
-  "count": 0
+  "count": 1
 }
