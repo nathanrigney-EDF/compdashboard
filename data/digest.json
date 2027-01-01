@@ -1,20 +1,20 @@
 {
   "articles": [
     {
-      "id": "recorded-future-exclusive----national-security-group-touts-trump-s",
+      "id": "recorded-future-motivations-and-perceived-identity-implications-of",
       "companyId": "recorded-future",
       "companyName": "Recorded Future",
       "category": "osint",
       "source": "news",
-      "sourceName": "Breitbart News",
-      "title": "Exclusive -- National Security Group Touts Trump\u2019s 2026 Foreign Policy Achievements",
-      "description": "From the capture of former Venezuelan leader Nicol\u00e1s Maduro to Monday\u2019s military strike targeting Cuba\u2019s growing drone program, Polaris National Security credits President Donald Trump with restoring American deterrence, strengthening international alliances,\u2026",
-      "url": "https://www.breitbart.com/politics/2026/12/30/exclusive-national-security-group-touts-trumps-2026-foreign-policy-achievements/",
-      "publishedAt": "2026-12-30T14:38:58Z",
-      "fetchedAt": "2026-12-31T17:39:49.814198+00:00"
+      "sourceName": "Plos.org",
+      "title": "Motivations and perceived identity implications of Arabizi use among Lebanese employees",
+      "description": "Introduction Arabizi is a frequently used means of digital writing in Lebanon where the Arabic language is represented with Latin letters, often with numbers. In this study the motivation behind the use of Arabizi, its link with self-confidence in spelling an\u2026",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364936",
+      "publishedAt": "2026-12-31T14:00:00Z",
+      "fetchedAt": "2027-01-01T17:52:37.045956+00:00"
     }
   ],
-  "generatedAt": "2026-12-31T17:41:16.255518+00:00",
+  "generatedAt": "2027-01-01T17:55:34.376761+00:00",
   "periodHours": 28,
   "count": 1
 }
